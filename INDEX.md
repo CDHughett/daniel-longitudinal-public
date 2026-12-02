@@ -32,16 +32,16 @@ Active phase:
 Phase 2 — Load Integration
 
 Weekly operating posture:
-Post-assessment continuity / supplemental running-tolerance observation
+Concurrent preparatory-load repeatability / recovery and mechanical continuity observation
 
 Broader Phase 2 substate:
 Consolidation / lock-in observation
 
 Active weekly window:
-2026-W47
+2026-W48
 
 Most recent closed window:
-2026-W46
+2026-W47
 
 Open model-error records:
 047, 048, 049, 050 (prospectively locked November forecasts; no outcomes integrated or scored)
@@ -137,8 +137,9 @@ November's four physical measurement files are archived under [`snapshots/2026-1
 # Reports
 
 - [`reports/README.md`](./reports/README.md) — report lifecycle
-- [`reports/2026-W47.md`](./reports/2026-W47.md) — current active report / post-assessment continuity and running tolerance
-- [`reports/2026-W46.md`](./reports/2026-W46.md) — most recent closed report / controlled re-entry with selective expansion
+- [`reports/2026-W48.md`](./reports/2026-W48.md) — current active report / concurrent preparatory-load repeatability and recovery/mechanical continuity
+- [`reports/2026-W47.md`](./reports/2026-W47.md) — most recent closed report / preserved functional economy under structured concurrent expansion
+- [`reports/2026-W46.md`](./reports/2026-W46.md) — preceding closed report / controlled re-entry with selective expansion
 - [`reports/2026-W45.md`](./reports/2026-W45.md) — preceding controlled-restraint closeout
 - [`reports/2026-W44.md`](./reports/2026-W44.md) — earlier consolidated-reintegration report
 - [`reports/2026-W43.md`](./reports/2026-W43.md) — earlier conditional-restoration context

@@ -101,9 +101,9 @@ Look for unresolved findings, corrected findings, source conflicts, and restrict
 
 Start with:
 
-[`../reports/2026-W46.md`](../reports/2026-W46.md)
+[`../reports/2026-W47.md`](../reports/2026-W47.md)
 
-Examine November 16–22's seven daily biomarker rows, seven canonical sleep records and ten completed training-session records. W46 preserves the original Active question and closes as **controlled re-entry with selective expansion** after two assessment-day training omissions and five familiar paired B1/LI days. Seven running minutes were recorded *within* two B1 sessions; the week totals **507 formal minutes**. Daily HRV averaged **64.6 ms**, separate overnight HRV **64.4 ms**, and sleep **7h17m**. The novel exposure and subjectively easy execution do not establish biological improvement or full mechanical clearance. Compare [W45 controlled restraint](../reports/2026-W45.md) with [W47's outcome-free Active question](../reports/2026-W47.md).
+Examine November 23–29's seven daily biomarker rows, seven canonical sleep records and thirteen completed training-session records. W47 preserves the original Active question and closes as **preserved functional economy under structured concurrent expansion** after seven B1, six LI and one scheduled LI rest. Fifteen running minutes were recorded *within* three B1 sessions; the week totals **670 formal minutes**. Daily HRV averaged **66.1 ms**, separate overnight HRV **69.4 ms**, and sleep **7h19m**. The transient November 27 recovery deviation, low-confidence REM and unilateral control observation remain visible. Familiar execution does not establish biological improvement or full mechanical clearance. Compare [W46 controlled re-entry](../reports/2026-W46.md) with [W48's outcome-free Active question](../reports/2026-W48.md).
 
 The point is to see how the archive moves from recorded values and observations toward bounded retrospective interpretation.
 

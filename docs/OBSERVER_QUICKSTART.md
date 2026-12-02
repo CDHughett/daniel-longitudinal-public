@@ -75,9 +75,9 @@ The private-source manifest registers SHA-256 only when the exact retained priva
 
 Open the most recent closed report:
 
-[`../reports/2026-W46.md`](../reports/2026-W46.md)
+[`../reports/2026-W47.md`](../reports/2026-W47.md)
 
-Check W46's original Active question separately from its **controlled re-entry with selective expansion** closeout. Audit five B1 (282 formal min / 15.86 approximate logged mi), five LI (225 formal min), **507 formal min / 10 sessions**, waking mass (227.0 lb), distinct Daily Biomarkers HRV (64.6 ms), overnight Sleep Log HRV (64.4 ms) and mean sleep (7h17m). Verify November 16–17 assessment placeholders create **no completed training**, and November 18/20 running minutes are already inside B1 duration. Compare [W45's controlled-restraint closeout](../reports/2026-W45.md) with [W47's outcome-free Active question](../reports/2026-W47.md). No November biological source result is evaluated in this weekly closeout.
+Check W47's original Active question separately from its **preserved functional economy under structured concurrent expansion** closeout. Audit seven B1 (400 formal min / 22.58 approximate logged mi), six LI (270 formal min), **670 formal min / 13 sessions**, waking mass (227.5 lb), distinct Daily Biomarkers HRV (66.1 ms), overnight Sleep Log HRV (69.4 ms) and mean sleep (7h19m). Verify November 27 scheduled LI rest creates **no completed LI session**, and the 15 running minutes are already inside B1 duration. Inspect the transient November 27 autonomic/body-mass deviation and all seven nights below 460 minutes without assigning causation. Compare [W46's re-entry closeout](../reports/2026-W46.md) with [W48's outcome-free Active question](../reports/2026-W48.md). No November biological source result is evaluated in this weekly closeout.
 
 Ask whether the report:
 
@@ -136,7 +136,7 @@ Read:
 
 Look for whether corrections, phase decisions, prediction closure, and source conflicts are handled under declared rules rather than outcome preference.
 
-When `LATEST.md` uses the weekly operating posture `Post-assessment continuity / supplemental running-tolerance observation` while `PHASE_MAP.md` retains the broader `Consolidation / lock-in observation` substate, treat the former as W47's open question and the latter as unchanged Phase 2 governance. W46's controlled re-entry with selective expansion and W45's controlled restraint are bounded historical functional evidence, not proof of improved VO₂max, durable running adaptation, unrestricted lumbar clearance or formal Phase 2D. W44/W43 remain earlier recovery records.
+When `LATEST.md` uses the weekly operating posture `Concurrent preparatory-load repeatability / recovery and mechanical continuity observation` while `PHASE_MAP.md` retains the broader `Consolidation / lock-in observation` substate, treat the former as W48's open question and the latter as unchanged Phase 2 governance. W47's preserved functional economy under structured concurrent expansion and W46's controlled re-entry with selective expansion are bounded historical functional evidence, not proof of improved VO₂max, durable running adaptation, unrestricted lumbar clearance or formal Phase 2D. W43–W45 remain earlier recovery/restraint records.
 
 ---
 

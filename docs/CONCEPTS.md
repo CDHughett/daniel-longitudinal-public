@@ -212,7 +212,7 @@ It may change from week to week without changing the declared phase or the broad
 
 A weekly operating posture organizes what the archive is currently watching; it does not by itself declare progression, a new substate, or a new phase.
 
-In active W47, *post-assessment continuity / supplemental running-tolerance observation* means recording familiar B1/LI and new post-B1 running as separable exposures, including delayed mechanical/autonomic observations without assuming benefit. Closed W46 documents **controlled re-entry with selective expansion**, W45 **controlled restraint**, W44 **consolidated reintegration** and W43 **conditional restoration**. None establishes unrestricted lumbar reserve, formal Phase 2D or a scored November prediction.
+In active W48, *concurrent preparatory-load repeatability / recovery and mechanical continuity observation* means comparing repeated execution of the familiar B1 anchor, separately identified running and deliberately varied preparatory LI, including delayed mechanical and autonomic response, sleep and unilateral control without assuming benefit. Closed W47 documents **preserved functional economy under structured concurrent expansion**, W46 **controlled re-entry with selective expansion**, W45 **controlled restraint**, W44 **consolidated reintegration** and W43 **conditional restoration**. None establishes durable adaptation, unrestricted lumbar reserve, formal Phase 2D or a scored November prediction.
 
 ---
 
@@ -465,7 +465,7 @@ AI disclosure:
 
 # Current Terminology State
 
-As of the current November 2026 archive state:
+As of the current December 2026 archive state:
 
 ```text
 Active phase:
@@ -475,7 +475,7 @@ Operating substate:
 Consolidation / lock-in observation
 
 Weekly operating posture:
-Post-assessment continuity / supplemental running-tolerance observation
+Concurrent preparatory-load repeatability / recovery and mechanical continuity observation
 
 Phase 2D:
 undeclared
