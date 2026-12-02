@@ -36,17 +36,17 @@ Specialized material such as model-error records, source provenance, testing art
 
 # Current archive state
 
-**Plain-language summary:** W46 closed as **controlled re-entry with selective expansion**: two November assessment days without completed training were followed by five familiar B1/LI pairs. The week recorded 282 B1 treadmill minutes (including seven new running minutes *within* existing B1), 225 LI minutes and 507 formal minutes in total. W47 observes post-assessment continuity and running tolerance; no durable adaptation, unrestricted lumbar clearance, provider-result adjudication or Phase 2D declaration is implied.
+**Plain-language summary:** W47 closed as **preserved functional economy under structured concurrent expansion**: seven B1 sessions (400 minutes, including 15 running minutes *within* B1), six LI sessions (270 minutes) and one scheduled LI rest day. Familiar immediate execution remained available during the first complete preparatory loading cycle. Weekly autonomic averages improved, with a transient recovery deviation and persistent sleep-duration shortfall. W48 observes repeatability, recovery and mechanical continuity without assuming durable adaptation, unrestricted lumbar clearance, provider-result adjudication or Phase 2D declaration.
 
 The formal archive labels below preserve the precise phase/state vocabulary used by reports and validators.
 
 | Domain | Current state |
 |---|---|
 | Phase | **Phase 2 — Load Integration** |
-| Weekly operating posture | **Post-assessment continuity / supplemental running-tolerance observation** |
+| Weekly operating posture | **Concurrent preparatory-load repeatability / recovery and mechanical continuity observation** |
 | Broader Phase 2 substate | **Consolidation / lock-in observation** |
-| Active weekly window | **2026-W47** |
-| Most recent closed window | **2026-W46** |
+| Active weekly window | **2026-W48** |
+| Most recent closed window | **2026-W47** |
 | Installed training architecture | **B1 + Load Integration** |
 | Open model-error records | **047–050: four prospective November predictions**; 041–046 closed |
 | Record 043 | **closed / not supported — `overall_improvement_not_met` / over** |
@@ -57,13 +57,13 @@ Current-state anchors retained for repository validation:
 
 ```text
 Active weekly window:
-2026-W47
+2026-W48
 
 Most recent closed window:
-2026-W46
+2026-W47
 ```
 
-W46 demonstrated reported re-entry into familiar paired training after two scheduled assessment days, with two brief post-B1 running exposures. The week totaled 507 formal minutes across ten completed sessions; the seven running minutes are included within B1, not counted twice. Actual resistance loads, segment-level physiological dose and delayed running/lumbar response remain incompletely verified. W43–W45 are preserved as historical observations; W47 is prospectively Active with no assigned result.
+W47 completed the reported preparatory cycle with 670 formal minutes across 13 completed sessions. The three five-minute running segments are included in B1, not counted twice; the scheduled Friday LI rest is not a session. Improved weekly recovery averages coexist with a transient November 27 deviation and all seven nights below the 460-minute monitoring target. Actual resistance loads, segment-level physiological dose and delayed mechanical response remain incompletely verified. W43–W46 remain historical observations; W48 is Active with no assigned result.
 
 Term definitions: [`docs/CONCEPTS.md`](./docs/CONCEPTS.md)  
 Authoritative current detail: [`LATEST.md`](./LATEST.md)
@@ -73,14 +73,14 @@ Authoritative current detail: [`LATEST.md`](./LATEST.md)
 
 # Machine-readable core
 
-Public daily biomarkers and canonical sleep now cover 287 continuous records each through November 22, 2026. Training comprises 461 completed sessions through November 22, including ten W46 blocks; assessment-day placeholders on November 16–17 are not completed sessions. The context index totals 59 bounded events, most recently ending November 20. The exact retained private v1.40 workbook is registered by hash but remains unpublished. Four November physical report artifacts are separately checksum-registered; numerical results, molecular reports and Model Error scoring are not integrated by the weekly rollover.
+Public daily biomarkers and canonical sleep now cover 294 continuous records each through November 29, 2026. Training comprises 474 completed sessions through November 29, including thirteen W47 blocks; the scheduled November 27 LI rest is not a completed session. The context index totals 62 bounded events, most recently ending November 29. The exact retained private v1.41 workbook is registered by hash but remains unpublished. Four November physical report artifacts are separately checksum-registered; numerical results, molecular reports and Model Error scoring are not integrated by the weekly rollover.
 
 | Dataset | Unit | Coverage |
 |---|---|---|
-| [`data/daily_biomarkers_v1.csv`](./data/daily_biomarkers_v1.csv) | one row per represented day | 287 continuous rows through 2026-11-22 |
-| [`data/sleep_longitudinal_v1.csv`](./data/sleep_longitudinal_v1.csv) | one governed wake-date row | 287 continuous rows through 2026-11-22 |
-| [`data/training_blocks_v1.csv`](./data/training_blocks_v1.csv) | one row per completed session/block | 461 rows through 2026-11-22 |
-| [`data/context_events_v1.csv`](./data/context_events_v1.csv) | one bounded context event | 59 rows through 2026-11-20 |
+| [`data/daily_biomarkers_v1.csv`](./data/daily_biomarkers_v1.csv) | one row per represented day | 294 continuous rows through 2026-11-29 |
+| [`data/sleep_longitudinal_v1.csv`](./data/sleep_longitudinal_v1.csv) | one governed wake-date row | 294 continuous rows through 2026-11-29 |
+| [`data/training_blocks_v1.csv`](./data/training_blocks_v1.csv) | one row per completed session/block | 474 rows through 2026-11-29 |
+| [`data/context_events_v1.csv`](./data/context_events_v1.csv) | one bounded context event | 62 rows through 2026-11-29 |
 
 Training is session-indexed: a represented day with zero completed training sessions does not require a synthetic training row.
 
