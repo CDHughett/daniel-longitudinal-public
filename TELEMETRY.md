@@ -24,7 +24,7 @@ On December 3, 2026, account availability was interrupted following an operator-
 
 The operator intends to redirect time and attention previously allocated to public-facing activity toward physical development, recovery, nutritional oversight, ordinary-life responsibilities, and longer-form intellectual work. This is a prospective resource-allocation intention, not a measured change in exposure, a demonstrated outcome, or an amendment to the governed training prescription.
 
-The [historical device-exposure evidence record](docs/methodology/2026-12-03-digital-exposure-transition.md) and [dated W48 observation amendment](reports/2026-W48.md#dated-contextual-amendment--2026-12-03-resource-allocation-pivot) preserve the contextual transition separately from any eventual outcome.
+The [historical device-exposure evidence record](docs/methodology/2026-12-03-digital-exposure-transition.md) and [dated W48 observation amendment](reports/2026-W48.md#dated-contextual-amendment-2026-12-03-resource-allocation-pivot) preserve the contextual transition separately from any eventual outcome.
 
 ## Current Observation Architecture
 
