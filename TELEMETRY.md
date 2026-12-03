@@ -4,7 +4,9 @@ This repository maintains a governed, artifact-first archive of the Daniel Longi
 
 By design, the repository prioritizes structured documentation, retrospective interpretation, stable methodology, and publicly inspectable artifacts. It intentionally excludes most real-time subjective reporting, informal commentary, and transient state observations from the governed archive layer.
 
-A parallel public X account serves as the project’s informal human telemetry layer:
+## Historical Public Telemetry
+
+Before the 2026-12-03 interruption, a parallel public X account served as the project's informal human telemetry layer:
 
 - real-time observations
 - subjective state notes
@@ -12,26 +14,29 @@ A parallel public X account serves as the project’s informal human telemetry l
 - training and recovery texture
 - public-facing commentary around ongoing execution
 
-These observations are not governed in the same way as the repository. They should not be treated as formal dataset entries, validated outcomes, or retrospective reports unless later incorporated into the archive through the repository’s normal documentation process.
+These observations were not governed in the same way as the repository. They should not be treated as formal dataset entries, validated outcomes, or retrospective reports unless incorporated into the archive through the repository's normal documentation process.
 
-The two layers serve different purposes:
+Historical public X account: [@CDHughett](https://x.com/CDHughett) (inactive as of 2026-12-03; historical reference only).
 
-- the repository preserves structured, versioned, retrospective artifacts
-- the X account preserves unstructured, real-time subjective texture
+## Public Telemetry Status — 2026-12-03
 
-Together, they provide complementary views of the same long-running observation process.
+On December 3, 2026, account availability was interrupted following an operator-reported platform suspension. The separate informal public telemetry layer is classified as inactive from this date. This status records the project's operating posture, not an independent verification of platform enforcement or a determination of permanent account availability.
 
-## Account
+The operator intends to redirect time and attention previously allocated to public-facing activity toward physical development, recovery, nutritional oversight, ordinary-life responsibilities, and longer-form intellectual work. This is a prospective resource-allocation intention, not a measured change in exposure, a demonstrated outcome, or an amendment to the governed training prescription.
 
-Public X account:
+## Current Observation Architecture
 
-[@CDHughett](https://x.com/CDHughett)
+- **Private contemporaneous capture:** daily subjective reports, wearable observations, session notes, and retained source artifacts continue under existing source and privacy boundaries.
+- **Governed public archive:** structured, versioned data, retrospective reports, methodology, and inspectable artifacts continue through this repository.
+- **Informal public telemetry:** inactive; historical commentary remains separate from governed evidence. No replacement platform is required for archive continuity.
+
+The interruption does not establish a break in private observation or the governed reporting process. Actual future data coverage remains subject to the normal source and reporting requirements.
 
 ## Relationship to the Archive
 
-The X account may provide useful context for interpreting subjective state, lived experience, and public-facing operational cadence around the archive.
+Historical informal commentary may provide useful context when available and admissible under existing documentation rules. The absence of a live public commentary stream does not authorize reconstruction of unavailable observations or changes to source hierarchy.
 
-However, the repository remains the primary source of record for:
+The repository remains the primary source of record for:
 
 - formal reports
 - structured data
