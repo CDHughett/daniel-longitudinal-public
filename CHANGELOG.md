@@ -13,6 +13,13 @@ Biological interpretation belongs in `/reports`. This file records release-level
 
 ## [Unreleased]
 
+### December 3 resource allocation pivot — Batches 1–3 on isolated branch; audit pending
+
+- Revised [`TELEMETRY.md`](TELEMETRY.md) and [`WHY_PUBLIC.md`](WHY_PUBLIC.md) to preserve the historical informal X telemetry function, record its inactive operational status following the operator-reported December 3 suspension, and clarify continuity of private contemporaneous capture and governed public reporting. No independent platform-enforcement verification or permanent account disposition is asserted.
+- Added the [dated historical digital-exposure record](docs/methodology/2026-12-03-digital-exposure-transition.md): November 8–28 complete 21-day app summaries (X 84h56m, ChatGPT 51h36m, X notifications 23,579 and app opens 12,704), separately bounded partial intervals and screen-time coverage, source definitions and limitations, and exact uploaded-file identity for 15 privately retained/supplied JPEGs (416,174 bytes; SHA-256 per file). Source images are not published; no task-specific ChatGPT share or recovered-time measurement is asserted.
+- Appended a [dated December 3 amendment to active W48](reports/2026-W48.md#dated-contextual-amendment-2026-12-03-resource-allocation-pivot) without replacing the original December 1 framing. Defined descriptive digital and physiological comparison windows, mixed-exposure and wake-date handling, source requirements, concurrent-exposure limitations and follow-up reviews; synchronized LATEST, INDEX and telemetry cross-references. No outcome or causal attribution is assigned.
+- Deferred the bounded machine-readable context event until represented public coverage and admissible source/retrospective classification support it. No experiment registration, prediction change, phase declaration, training prescription change, CSV or schema change, snapshot alteration, or published v1.1.0 release/DOI change. Independent audit, official validation and PR integration remain pending; Unreleased documentation maintenance only.
+
 ### December 1 W47/W48 rollover — Batches 1–3 on isolated branch; independent audit pending
 
 - Registered exact retained private `Daniel_Dataset_v1.41` (November 23–29; 369,420 bytes; SHA-256 `6ce4cfb35a2e82b3146e8bf2e9a580974c9f4017583d0c1880ca85045e3301a0`) without publishing the workbook or full Week 42 Operator Narrative. Mixed source dates, structured-versus-note HRV/mean-HR differences, Low REM confidence, estimated awake/awakening fields and the confirmed false-positive nap exclusion remain bounded.

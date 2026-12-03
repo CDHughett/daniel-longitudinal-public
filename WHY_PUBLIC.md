@@ -35,11 +35,9 @@ The project may contain subjective, behavioral, physiological, and identity-leve
 
 In that sense, the public archive is the governed observation layer, not the full lived experience.
 
-Real-time subjective context is maintained separately through the project’s public telemetry layer:
+Real-time subjective context is maintained separately through private contemporaneous capture. The project's former informal public X telemetry layer is inactive as of December 3, 2026. Its historical role and current status are documented in [`TELEMETRY.md`](TELEMETRY.md).
 
-[`TELEMETRY.md`](TELEMETRY.md)
-
-This separation allows the repository to remain artifact-first while still acknowledging that some useful context exists outside the governed archive.
+This separation allows the repository to remain artifact-first while acknowledging that some useful context exists outside the governed archive. Continued public archival reporting does not depend on maintaining a real-time public commentary platform.
 
 ---
 
