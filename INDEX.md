@@ -32,16 +32,16 @@ Active phase:
 Phase 2 — Load Integration
 
 Weekly operating posture:
-Concurrent preparatory-load repeatability / recovery and mechanical continuity observation
+Recovery-informed preparatory progression and resource-allocation follow-up
 
 Broader Phase 2 substate:
 Consolidation / lock-in observation
 
 Active weekly window:
-2026-W48
+2026-W49
 
 Most recent closed window:
-2026-W47
+2026-W48
 
 Open model-error records:
 047, 048, 049, 050 (prospectively locked November forecasts; no outcomes integrated or scored)
@@ -65,12 +65,12 @@ August structured molecular integration:
 complete for currently represented fields
 
 Current weekly posture:
-source-backed familiar B1/LI continuity with separately documented supplemental running, delayed lumbar/recovery observation and no presumed provider results, forced loading or Phase 2D declaration
+recovery reassessment and traceable selected development around familiar B1/LI references, delayed mechanical/recovery observation and resource-allocation follow-up; no presumed provider results, forced loading or Phase 2D declaration
 ```
 
 Current state source: [`LATEST.md`](./LATEST.md)
 
-**December 3, 2026 contextual observation:** [Telemetry architecture](./TELEMETRY.md) · [Historical digital-exposure evidence and private-source inventory](./docs/methodology/2026-12-03-digital-exposure-transition.md) · [W48 dated prospective amendment](./reports/2026-W48.md#dated-contextual-amendment-2026-12-03-resource-allocation-pivot). Material contextual transition only; outcomes unassigned, existing weekly posture and phase unchanged.
+**December 3, 2026 contextual observation:** [Telemetry architecture](./TELEMETRY.md) · [Historical digital-exposure evidence and private-source inventory](./docs/methodology/2026-12-03-digital-exposure-transition.md) · [W48 dated prospective amendment](./reports/2026-W48.md#dated-contextual-amendment-2026-12-03-resource-allocation-pivot) · [W48 retrospective closeout](./reports/2026-W48.md). [Initial Batch 5 follow-up](./docs/methodology/2026-12-07-resource-allocation-pivot-initial-followup.md). Bounded context events represented through December 6; completed mixed device-week evidence registered, causal outcomes unassigned and phase unchanged.
 
 ---
 
@@ -139,8 +139,9 @@ November's four physical measurement files are archived under [`snapshots/2026-1
 # Reports
 
 - [`reports/README.md`](./reports/README.md) — report lifecycle
-- [`reports/2026-W48.md`](./reports/2026-W48.md) — current active report / concurrent preparatory-load repeatability and recovery/mechanical continuity
-- [`reports/2026-W47.md`](./reports/2026-W47.md) — most recent closed report / preserved functional economy under structured concurrent expansion
+- [`reports/2026-W49.md`](./reports/2026-W49.md) — current active report / recovery-informed preparatory progression and resource-allocation follow-up
+- [`reports/2026-W48.md`](./reports/2026-W48.md) — most recent closed report / preparatory-load reproducibility with variable recovery and emerging unilateral control
+- [`reports/2026-W47.md`](./reports/2026-W47.md) — earlier preserved functional economy under structured concurrent expansion
 - [`reports/2026-W46.md`](./reports/2026-W46.md) — preceding closed report / controlled re-entry with selective expansion
 - [`reports/2026-W45.md`](./reports/2026-W45.md) — preceding controlled-restraint closeout
 - [`reports/2026-W44.md`](./reports/2026-W44.md) — earlier consolidated-reintegration report
