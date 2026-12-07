@@ -212,7 +212,7 @@ It may change from week to week without changing the declared phase or the broad
 
 A weekly operating posture organizes what the archive is currently watching; it does not by itself declare progression, a new substate, or a new phase.
 
-In active W48, *concurrent preparatory-load repeatability / recovery and mechanical continuity observation* means comparing repeated execution of the familiar B1 anchor, separately identified running and deliberately varied preparatory LI, including delayed mechanical and autonomic response, sleep and unilateral control without assuming benefit. Closed W47 documents **preserved functional economy under structured concurrent expansion**, W46 **controlled re-entry with selective expansion**, W45 **controlled restraint**, W44 **consolidated reintegration** and W43 **conditional restoration**. None establishes durable adaptation, unrestricted lumbar reserve, formal Phase 2D or a scored November prediction.
+In active W49, *recovery-informed preparatory progression and resource-allocation follow-up* means observing recovery reassessment, any separately documented development of training and movement capability around recognizable reference exposures, and the changed ordinary-life context without presuming progression or benefit. Closed W48 documents **preparatory-load reproducibility with variable recovery and emerging unilateral control**, W47 **preserved functional economy under structured concurrent expansion**, W46 **controlled re-entry with selective expansion**, W45 **controlled restraint**, W44 **consolidated reintegration** and W43 **conditional restoration**. None establishes durable adaptation, unrestricted lumbar reserve, formal Phase 2D or a scored November prediction.
 
 ---
 
@@ -475,7 +475,7 @@ Operating substate:
 Consolidation / lock-in observation
 
 Weekly operating posture:
-Concurrent preparatory-load repeatability / recovery and mechanical continuity observation
+Recovery-informed preparatory progression and resource-allocation follow-up
 
 Phase 2D:
 undeclared

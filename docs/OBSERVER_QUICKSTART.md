@@ -75,9 +75,9 @@ The private-source manifest registers SHA-256 only when the exact retained priva
 
 Open the most recent closed report:
 
-[`../reports/2026-W47.md`](../reports/2026-W47.md)
+[`../reports/2026-W48.md`](../reports/2026-W48.md)
 
-Check W47's original Active question separately from its **preserved functional economy under structured concurrent expansion** closeout. Audit seven B1 (400 formal min / 22.58 approximate logged mi), six LI (270 formal min), **670 formal min / 13 sessions**, waking mass (227.5 lb), distinct Daily Biomarkers HRV (66.1 ms), overnight Sleep Log HRV (69.4 ms) and mean sleep (7h19m). Verify November 27 scheduled LI rest creates **no completed LI session**, and the 15 running minutes are already inside B1 duration. Inspect the transient November 27 autonomic/body-mass deviation and all seven nights below 460 minutes without assigning causation. Compare [W46's re-entry closeout](../reports/2026-W46.md) with [W48's outcome-free Active question](../reports/2026-W48.md). No November biological source result is evaluated in this weekly closeout.
+Check W48's original Active question and December 3 dated amendment separately from its **preparatory-load reproducibility with variable recovery and emerging unilateral control** closeout. Audit seven B1 (405 formal min / 23.04 approximate logged mi), six LI (270 formal min), **675 formal min / 13 sessions**, waking mass (227.9 lb), distinct Daily Biomarkers HRV (66.1 ms), overnight Sleep Log HRV (66.9 ms) and mean sleep (7h29m). Verify December 4 scheduled LI rest creates **no completed LI session**, and 15 running minutes are already inside B1. Inspect the incidental December 3 walking extension, late-week recovery variability, confirmed false-positive nap exclusion and subjective unilateral control improvement without assigning causation. Compare [W47's first preparatory cycle](../reports/2026-W47.md) with [W49's outcome-free Active question](../reports/2026-W49.md). No November biological source result is evaluated here.
 
 Ask whether the report:
 
@@ -136,7 +136,7 @@ Read:
 
 Look for whether corrections, phase decisions, prediction closure, and source conflicts are handled under declared rules rather than outcome preference.
 
-When `LATEST.md` uses the weekly operating posture `Concurrent preparatory-load repeatability / recovery and mechanical continuity observation` while `PHASE_MAP.md` retains the broader `Consolidation / lock-in observation` substate, treat the former as W48's open question and the latter as unchanged Phase 2 governance. W47's preserved functional economy under structured concurrent expansion and W46's controlled re-entry with selective expansion are bounded historical functional evidence, not proof of improved VO₂max, durable running adaptation, unrestricted lumbar clearance or formal Phase 2D. W43–W45 remain earlier recovery/restraint records.
+When `LATEST.md` uses the weekly operating posture `Recovery-informed preparatory progression and resource-allocation follow-up` while `PHASE_MAP.md` retains the broader `Consolidation / lock-in observation` substate, treat the former as W49's open question and the latter as unchanged Phase 2 governance. W48's preparatory-load reproducibility with variable recovery and emerging unilateral control and W47's preserved functional economy under structured concurrent expansion are bounded historical functional evidence, not proof of improved VO₂max, durable adaptation, unrestricted lumbar clearance, pivot benefit or formal Phase 2D. W43–W46 remain earlier recovery/restraint and re-entry records.
 
 ---
 
