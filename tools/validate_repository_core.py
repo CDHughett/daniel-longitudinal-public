@@ -1580,8 +1580,8 @@ class Validator:
                     ),
                 )
 
-        # Newly registered 047-050 require a separate documented closure.
-        protected_open_ids: tuple[int, ...] = (47, 48, 49, 50)
+        # 049 closed in the separate November physical adjudication; 050 is unscored.
+        protected_open_ids: tuple[int, ...] = (47, 48, 50)
 
         for record_id in protected_open_ids:
             row = by_id.get(record_id)
@@ -1761,6 +1761,12 @@ class Validator:
                 "actual": "failed_autonomic_recompression",
                 "error_direction": "over",
             },
+            49: {
+                "actual": "1",
+                "error_direction": "none",
+                "error_absolute": "0",
+                "error_pct": "0%",
+            },
         }
 
         for (
@@ -1857,6 +1863,15 @@ class Validator:
                         ),
                     )
 
+        # Protect all numeric scoring fields of the closed November state.
+        for record_id, expected in protected_closed_records.items():
+            row = by_id.get(record_id, {})
+            for field in ("error_absolute", "error_pct"):
+                if field in expected and row.get(field, "").strip() != expected[field]:
+                    self.report.error(
+                        check, f"Record {record_id:03d} protected closed {field} drift"
+                    )
+
         if (
             not duplicates
             and not missing
@@ -1868,8 +1883,8 @@ class Validator:
                     f"{len(ids)} records continuous "
                     f"from {min(ids):03d} through "
                     f"{max(ids):03d}; "
-                    "041-046 closed/scored; "
-                    "047-050 open, forecast-locked; "
+                    "041-046 and 049 closed/scored; "
+                    "047, 048, and 050 open; "
                     "041-050 registration provenance preserved"
                 ),
             )

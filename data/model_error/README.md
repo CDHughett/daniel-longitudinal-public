@@ -27,7 +27,7 @@ Primary prediction-versus-outcome register.
 
 The file contains the archive's forward-logged prediction history beginning with record 013 and the later protected preregistered block.
 
-Current register: **38 records (013–050), including four open prospective November 2026 predictions**. The existing closed 041–046 outcomes remain intact:
+Current register: **38 records (013–050), including three open November 2026 predictions and one closed November state**. The existing closed 041–046 outcomes remain intact:
 
 ```text
 041 closed / supported
@@ -39,11 +39,11 @@ Current register: **38 records (013–050), including four open prospective Nove
 
 047 OPEN / epigenetic_pace / point 0.76 DunedinPACE
 048 OPEN / epigenetic_symphony_age / range 40.0-44.0 years
-049 OPEN / dexa_body_composition / conjunctive state (fat <=36.0 lb AND lean >=183.0 lb)
-050 OPEN / vo2max_relative / state (formal relative VO2max >=52.0 mL/kg/min)
+049 CLOSED / supported / 33.5 lb fat and 184 lb provider-defined lean
+050 OPEN / unscored / provider report 49 mL/kg/min; method evidence pending
 ```
 
-Open 047–050 are registered on **2026-10-19** as `gpt6-subject-calibrated`, primary predictions with `calibration_state=pre`. Their actual/error fields remain empty. The numeric DEXA/VO₂ cutoffs are locked in the [evaluation companion](../../methodology/open_prediction_evaluation_plan_047_050.md); the two state rows encode the predicted condition as `prediction_value=1`.
+Records 047–050 were registered on **2026-10-19** as `gpt6-subject-calibrated` primary predictions with `calibration_state=pre`. Only 049 has been scored; open actual/error fields remain empty. See the [physical-source adjudication](../../snapshots/2026-11/physical-source-adjudication.md). The numeric DEXA/VO₂ cutoffs are locked in the [evaluation companion](../../methodology/open_prediction_evaluation_plan_047_050.md); the two state rows encode the predicted condition as `prediction_value=1`.
 
 **November source and scoring documents:** [prospective collection plan](../../methodology/2026-11-snapshot-collection-plan.md) and [locked 047–050 evaluation plan](../../methodology/open_prediction_evaluation_plan_047_050.md). Predicted outcomes are not observed outcomes, an automatic Phase 2D declaration, or authorization to change training.
 
@@ -293,12 +293,12 @@ AI output remains subordinate to source evidence and the registered evaluation b
 
 The repository validator protects selected recent records against accidental drift, including:
 
-- required closed state of records 041–046
+- required closed state of records 041–046 and 049
 - protected actual values and error directions, including record 043 `overall_improvement_not_met` / `over`
 - `calibration_state=pre` registration provenance for 041–046
 - preservation of original registered prediction narratives
-- immutable registration fields and required `open` status for 047–050 until separately governed adjudication
-- all four open outcome/error columns remaining blank
+- immutable registration fields for 047–050; open status for 047, 048 and 050 until separately governed adjudication
+- all four outcome/error columns remaining blank for open records, and all four scored values fixed for closed 049
 - exact Git-blob protection of the 047–050 evaluation companion
 
 The validator does not independently decide whether a scientific adjudication was correct. A future scoring/closure commit must explicitly update open-status protections without changing the original forecast.

@@ -101,7 +101,7 @@ Use:
 - [`../reports/2026-08-biological-snapshot.md`](../reports/2026-08-biological-snapshot.md)
 - [`../snapshots/2026-11/2026-11 Epoch.md`](../snapshots/2026-11/2026-11%20Epoch.md) — partial November physical intake, not a complete biological integration
 
-Check source identity, timing, preparation conditions, checksum coverage, missingness, and whether interpretation remains distinct from artifact preservation. August has completed biological integration; November's four physical files remain archived without completed source-content/privacy admissibility or numerical/Molecular scoring.
+Check source identity, timing, preparation conditions, checksum coverage, missingness, and whether interpretation remains distinct from artifact preservation. August has completed biological integration. The [November source review](../snapshots/2026-11/physical-source-adjudication.md) separately documents a partial physical integration and remaining evidence gaps.
 
 Earlier contemporaneous files may correctly retain then-current language such as provider results pending. Current completion state is controlled by `LATEST.md`, the August retrospective synthesis, source-provenance reconciliation, and the closed Model Error 043 record.
 
@@ -117,7 +117,7 @@ Read:
 - [`../methodology/2026-11-snapshot-collection-plan.md`](../methodology/2026-11-snapshot-collection-plan.md)
 - [`../methodology/open_prediction_evaluation_plan_047_050.md`](../methodology/open_prediction_evaluation_plan_047_050.md)
 
-Check whether predictions were registered before outcomes, remained bounded and falsifiable, and stayed visible when wrong. **041–046 are closed; 047–050 are open November 2026 forecasts**, with no provider-admissible outcome transcribed or scored in the registry. Four November physical source artifacts are archived, not equivalent to scored outcomes. Verify the 2026-10-19 registration, source/precision rules, blank outcome/error fields and frozen thresholds. Do not add 047–050 to UDI or concordance until formal closure.
+Check whether predictions were registered before outcomes, remained bounded and falsifiable, and stayed visible when wrong. **041–046 and 049 are closed; 047, 048 and 050 remain open.** Verify the 2026-10-19 registration, fixed source and precision rules, blank outcomes for open records, and the separate 049 adjudication. Only eligible closed outcomes enter concordance; state outcomes do not enter magnitude UDI.
 
 For future model-error schema semantics, see:
 

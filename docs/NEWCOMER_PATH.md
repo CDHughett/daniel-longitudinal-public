@@ -121,7 +121,7 @@ Read:
 
 Review collection conditions, source artifacts, recorded deviations, completed TruDiagnostic integration, and the distinction between preserved source evidence, retrospective biological synthesis, and the fixed Record 043 adjudication.
 
-Earlier contemporaneous documents may correctly describe TruDiagnostic results as pending or Record 043 as open because those statements were true when written. Use the current synthesis and closure files above for the completed August state. The separate [November partial epoch](../snapshots/2026-11/2026-11%20Epoch.md) holds four physical checksum-registered source artifacts; numerical integration, molecular reports and Model Error scoring remain separate pending work.
+Earlier contemporaneous documents may correctly describe TruDiagnostic results as pending or Record 043 as open because those statements were true when written. Use the current synthesis and closure files above for the completed August state. The [November partial epoch](../snapshots/2026-11/2026-11%20Epoch.md) holds four checksum-registered physical artifacts. The [source review](../snapshots/2026-11/physical-source-adjudication.md) records DEXA integration and the remaining evidence gaps.
 
 ---
 
@@ -140,7 +140,7 @@ UDI canonically means **Unobstructed Delta Index**.
 
 It is an experimental directional prediction-error framework for eligible magnitude-based records. State and trajectory predictions are evaluated separately through concordance rather than forced into magnitude UDI.
 
-The prediction layer exists for calibration, not authority. The current register has **four open November forecasts (047–050)** with no adjudicated November outcomes, alongside closed historical records 041–046. The November physical artifact archive is not a scored result. The 2026-10-19 prospective plan fixes DunedinPACE, SymphonyAge, DEXA and relative VO₂max scoring; mere source-file presence or familiar training does not prove improvement or Phase 2D eligibility.
+The prediction layer exists for calibration, not authority. The current register has **one closed November forecast (049)** and **three open ones (047, 048 and 050)**, alongside closed historical records 041–046. Artifact presence alone does not make a scored result. The 2026-10-19 prospective plan fixes DunedinPACE, SymphonyAge, DEXA and relative VO₂max scoring; mere source-file presence or familiar training does not prove improvement or Phase 2D eligibility.
 
 ---
 

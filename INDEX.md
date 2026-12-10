@@ -44,10 +44,10 @@ Most recent closed window:
 2026-W48
 
 Open model-error records:
-047, 048, 049, 050 (prospectively locked November forecasts; no outcomes integrated or scored)
+047, 048, 050 (prospectively locked November forecasts; unscored)
 
 Recently closed:
-041, 042, 043, 044, 045, 046
+041, 042, 043, 044, 045, 046, 049
 
 Record 043:
 closed / not supported — overall_improvement_not_met / over
@@ -132,7 +132,7 @@ This record preserves the distinction between provider-displayed administrative 
 
 Current August physical and molecular source artifacts are preserved under [`snapshots/2026-08/`](./snapshots/2026-08/), with SHA-256 registration in the folder manifest.
 
-November's four physical measurement files are archived under [`snapshots/2026-11/`](./snapshots/2026-11/) with a four-entry [`checksums.txt`](./snapshots/2026-11/checksums.txt). The November epoch is a partial artifact record: full source admissibility, molecular results, structured result transcription, and Model Error 047–050 scoring remain separate pending work.
+November's four physical measurement files are archived under [`snapshots/2026-11/`](./snapshots/2026-11/) with a four-entry [`checksums.txt`](./snapshots/2026-11/checksums.txt). The epoch remains partial. The [physical-source review](./snapshots/2026-11/physical-source-adjudication.md) documents DEXA integration and 049 closure, the unscored VO₂ observation, and pending molecular evidence.
 
 ---
 
@@ -187,7 +187,7 @@ Registered plans:
 - [`methodology/2026-11-snapshot-collection-plan.md`](./methodology/2026-11-snapshot-collection-plan.md) — pre-outcome November collection rules
 - [`methodology/open_prediction_evaluation_plan_047_050.md`](./methodology/open_prediction_evaluation_plan_047_050.md) — four locked prospective November forecasts
 
-The protected 041–046 block remains fully closed with original registrations and outcomes preserved. **047–050 are four newly open, primary forecasts** for November 2026: DunedinPACE 0.76, SymphonyAge 40.0–44.0 years, DEXA fat ≤36.0 lb and lean ≥183.0 lb, and formal relative VO₂max ≥52.0 mL/kg/min. No November outcomes or new UDI calculations have been recorded.
+The original 041–046 closures are preserved. Of the four prospectively registered November records, **049 is closed / supported** and **047, 048 and 050 are open**. State concordance incorporates 049; magnitude UDI is unchanged. See the [physical-source review](./snapshots/2026-11/physical-source-adjudication.md).
 
 ---
 
