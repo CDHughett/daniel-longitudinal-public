@@ -13,6 +13,11 @@ Biological interpretation belongs in `/reports`. This file records release-level
 
 ## [Unreleased]
 
+### December 10 November physical-source adjudication
+
+- Published a limited [source-adjudication record](snapshots/2026-11/physical-source-adjudication.md) and a DEXA-only partial snapshot row. Closed Model Error 049 as supported under the original rule; 050 remains open despite the observed provider VO₂ number because method and validity checks are incomplete. The molecular records 047–048 remain open.
+- Updated the validator to protect 049's scored fields and preserve all four original registrations; state concordance is now 12/15. Magnitude UDI, weekly records, prior snapshot rows, artifact bytes, frozen evaluation plan and published release are unchanged.
+
 ### December 7 W48/W49 rollover — Batches 1–3 on isolated branch; independent audit pending
 
 - Registered exact retained private `Daniel_Dataset_v1.42` (November 30–December 6; 374,567 bytes; SHA-256 `bab3bac07f9b22a745e0d27f6ad94f625351099de474733c3f4bed37c3878ef7`) without publishing the workbook or full December Week 43 Operator Narrative. Mixed date representations, dedicated daily versus note HR/temperature differences, activity-energy discrepancy, estimated sleep fields and confirmed December 3 false-positive nap exclusion remain bounded.

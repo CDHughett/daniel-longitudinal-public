@@ -205,7 +205,7 @@ On **2026-10-19**, four prospective **primary, open** predictions were registere
 | 049 | state | DEXA fat ≤36.0 lb AND lean ≥183.0 lb |
 | 050 | state | Relative VO₂max ≥52.0 mL/kg/min |
 
-These are individually evaluated forecasts, **not** outcomes or proof of a Phase 2D transition. Records 041–046 stay closed. Original source precision, admissibility and evidence sufficiency govern future closure. See [`../data/model_error/README.md`](../data/model_error/README.md) for the registry's current state. No UDI/concordance update occurs until applicable future outcomes are formally adjudicated.
+These are individually evaluated forecasts, **not** outcomes or proof of a Phase 2D transition. Records 041–046 stay closed. Original source precision, admissibility and evidence sufficiency govern closure. The [December 10 physical-source review](../snapshots/2026-11/physical-source-adjudication.md) closes 049 and documents why 050 remains unscored. See [`../data/model_error/README.md`](../data/model_error/README.md) for the registry's current state. Only eligible formally adjudicated outcomes enter concordance or magnitude UDI as applicable.
 
 ---
 

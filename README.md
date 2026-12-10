@@ -48,7 +48,7 @@ The formal archive labels below preserve the precise phase/state vocabulary used
 | Active weekly window | **2026-W49** |
 | Most recent closed window | **2026-W48** |
 | Installed training architecture | **B1 + Load Integration** |
-| Open model-error records | **047–050: four prospective November predictions**; 041–046 closed |
+| Open model-error records | **047, 048, 050**; 041–046 and 049 closed |
 | Record 043 | **closed / not supported — `overall_improvement_not_met` / over** |
 | August snapshot | **source artifacts archived, reconciled, structured, checksum-protected** |
 | Formal Phase 2D declaration | **none** |
@@ -158,7 +158,7 @@ Integrated snapshot values are represented in:
 - [`data/biomarker_snapshot.csv`](./data/biomarker_snapshot.csv)
 - [`data/epigenetic_longitudinal.csv`](./data/epigenetic_longitudinal.csv)
 
-Four November physical files are archived under the [partial November epoch](./snapshots/2026-11/2026-11%20Epoch.md) and registered in its [checksum manifest](./snapshots/2026-11/checksums.txt): two DEXA images, one supplemental Tanita image and one formal VO₂ PDF. Their archive presence is not numerical integration, provider-content admissibility, a completed privacy review or Model Error scoring; November molecular provider-result documents remain absent.
+Four November physical files are archived under the [partial November epoch](./snapshots/2026-11/2026-11%20Epoch.md) and registered in its [checksum manifest](./snapshots/2026-11/checksums.txt): two DEXA images, one supplemental Tanita image and one formal VO₂ PDF. The separate [physical-source review](./snapshots/2026-11/physical-source-adjudication.md) integrates November DEXA and closes 049. The provider VO₂ value is documented there, but 050 remains open pending admissibility. November molecular provider-result documents remain absent.
 
 ---
 
@@ -177,16 +177,16 @@ Recent protected records:
 
 Record 043 remains fixed under its preregistered biological scoring boundary. Later favorable training or behavioral evidence does not reopen or rescue the outcome.
 
-**Four November 2026 predictions are now prospectively registered and open, not scored:**
+**November 2026 prediction register:**
 
 | Record | Forecast locked on 2026-10-19 | Type | Status |
 |---|---|---|---|
 | 047 | DunedinPACE = 0.76 | point | **Open** |
 | 048 | SymphonyAge 40.0–44.0 years inclusive | range | **Open** |
-| 049 | DEXA fat ≤36.0 lb **and** lean ≥183.0 lb | state (two conditions) | **Open** |
-| 050 | Provider-measured relative VO₂max ≥52.0 mL/kg/min | state | **Open** |
+| 049 | DEXA fat ≤36.0 lb **and** lean ≥183.0 lb | state (two conditions) | **Closed / supported**: 33.5 lb fat, 184 lb lean |
+| 050 | Provider-measured relative VO₂max ≥52.0 mL/kg/min | state | **Open / unscored**: provider reports 49; method evidence pending |
 
-The open records contain **no November outcomes**. Collection rules: [`methodology/2026-11-snapshot-collection-plan.md`](./methodology/2026-11-snapshot-collection-plan.md). Locked forecasts and scoring rules: [`methodology/open_prediction_evaluation_plan_047_050.md`](./methodology/open_prediction_evaluation_plan_047_050.md). The complete registry is [`data/model_error/model_error_gap_v1.csv`](./data/model_error/model_error_gap_v1.csv). Numerical thresholds do not authorize training changes or a Phase 2D declaration.
+The actual and error fields of the open records remain blank. Collection rules: [`methodology/2026-11-snapshot-collection-plan.md`](./methodology/2026-11-snapshot-collection-plan.md). Locked forecasts and scoring rules: [`methodology/open_prediction_evaluation_plan_047_050.md`](./methodology/open_prediction_evaluation_plan_047_050.md). The complete registry is [`data/model_error/model_error_gap_v1.csv`](./data/model_error/model_error_gap_v1.csv). Numerical thresholds do not authorize training changes or a Phase 2D declaration.
 
 Full adjudication: [`data/model_error/record_043_closure.md`](./data/model_error/record_043_closure.md)
 
