@@ -29,7 +29,7 @@ Formal archive labels and governance state:
 - **Recovery posture:** W48 mean canonical sleep 7h29m (five nights below 460 min), structured Daily Biomarkers HRV 66.1 ms, separate overnight HRV 66.9 ms, daily resting HR 47.4 bpm, daily average HR 61.7 bpm and sleeping HR 47.6 bpm; six Low and one Medium REM-confidence labels. December 4–6 overnight HRV 60/68/60 ms with final Moderate/Caution readiness; no cause or unrestricted readiness inferred
 - **Bodyweight/intake posture:** Seven W48 waking weights averaged 227.9 lb (226.9–229.0 lb); narrowed observed range relative to W47 does not establish tissue change or energy balance. Acute post-B1 and pre-/post-GI measurements are not comparable to standardized waking weight or DEXA/Tanita
 - **Reserve/progression posture:** Two reported preparatory cycles and six standardized running segments completed; familiar immediate function remained available and unilateral high-box step-up control reportedly improved. Actual segment HR/RPE, delayed local response and unrestricted loading reserve remain unverified; no automatic progression is authorized
-- **Model-error posture:** Records 041–046 and 049 are closed; 043 remains not supported. **047, 048 and 050** remain open with the original forecasts locked
+- **Model-error posture:** Records 041–046, 049 and 050 are closed; 043 remains not supported. **047 and 048** remain open with their original forecasts locked
 - **Data-quality posture:** DQ-011 still open on the 2026-09-08 resting-heart-rate source; other source differences not silently corrected
 - **Formal Phase 2D declaration:** None
 - **August snapshot:** Physical and molecular sources archived/reconciled; Model Error 043 adjudication complete
@@ -104,9 +104,9 @@ Active report: [`reports/2026-W49.md`](reports/2026-W49.md). Four physical Novem
 | 047 | **Open** — DunedinPACE 0.76 (point) |
 | 048 | **Open** — SymphonyAge 40.0–44.0 years (range) |
 | 049 | **Closed / supported**: DEXA 33.5 lb fat and 184 lb lean meet both locked thresholds |
-| 050 | **Open / unscored**: report shows 49 mL/kg/min versus ≥52; method evidence pending |
+| 050 | **Closed / not supported**: provider reports 49 mL/kg/min versus ≥52.0 |
 
-The four November forecasts were registered **2026-10-19 before outcome access**. The actual/error fields of 047, 048 and 050 remain blank. Their [collection-governance plan](methodology/2026-11-snapshot-collection-plan.md) and [prospectively locked evaluation plan](methodology/open_prediction_evaluation_plan_047_050.md) govern source comparability, failure and missingness; planned collection does not imply test completion. [Separate physical-source review](snapshots/2026-11/physical-source-adjudication.md): state concordance is 12/15 after 049; magnitude UDI is unchanged.
+The four November forecasts were registered **2026-10-19 before outcome access**. The actual/error fields of 047 and 048 remain blank. Their [collection-governance plan](methodology/2026-11-snapshot-collection-plan.md) and [prospectively locked evaluation plan](methodology/open_prediction_evaluation_plan_047_050.md) govern source comparability, failure and missingness; planned collection does not imply test completion. [Separate physical-source review](snapshots/2026-11/physical-source-adjudication.md): state concordance is 12/16 after both physical closures; magnitude UDI is unchanged.
 
 Record 043’s criterion-level adjudication is preserved in [`data/model_error/record_043_closure.md`](data/model_error/record_043_closure.md).
 
@@ -129,7 +129,7 @@ Fixed scoring windows remain fixed. Later evidence does not retroactively rescue
 - public training contains 487 completed-session rows through 2026-12-06
 - public context index contains 64 bounded events through 2026-12-06
 - August TruDiagnostic provider artifacts remain registered in the August checksum manifest
-- four November physical artifacts retain their separate SHA-256 manifest; a limited DEXA result is integrated with 049 closed, while 050 and molecular intake remain pending
+- four November physical artifacts retain their separate SHA-256 manifest; the November DEXA and VO₂ evidence supports separate 049 and 050 closures; molecular intake remains pending
 - the August provider-header versus contemporaneous collection-record distinction remains preserved in [`data/source_provenance/2026-08-trudiagnostic-reconciliation.md`](data/source_provenance/2026-08-trudiagnostic-reconciliation.md)
 
 Verification guide: [`VERIFICATION.md`](VERIFICATION.md)  

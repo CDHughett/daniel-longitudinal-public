@@ -184,7 +184,7 @@ Where present, an accompanying epoch file serves as the temporal anchor record f
 - The four currently available physical files were archived on 2026-11-23 and are registered in the folder's SHA-256 checksum manifest. The checksums establish file identity, not measurement validity or privacy clearance.
 - Tanita is supplemental after the planned Bod Pod assessment was unavailable; it is not interchangeable with Bod Pod or DEXA.
 - No November TruAge, Advanced TruAge, or TruHealth provider-result documents are present in the snapshot folder; molecular evidence remains pending.
-- [The December 10 physical-source review](./snapshots/2026-11/physical-source-adjudication.md) transcribes the DEXA observations and closes 049 as supported. The reported VO₂ value is documented but 050 remains unscored pending method and validity evidence; 047–048 also remain open.
+- [The December 10 physical-source review](./snapshots/2026-11/physical-source-adjudication.md) transcribes the DEXA observations and closes 049 as supported. The VO₂ review closes 050 as not supported after participant source-context confirmation; records 047–048 remain open.
 - This is a partial, artifact-first archive intake, not a completed November biological synthesis, phase transition, or validation of report contents.
 
 ---

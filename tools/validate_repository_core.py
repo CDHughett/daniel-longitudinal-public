@@ -1580,8 +1580,8 @@ class Validator:
                     ),
                 )
 
-        # 049 closed in the separate November physical adjudication; 050 is unscored.
-        protected_open_ids: tuple[int, ...] = (47, 48, 50)
+        # Physical records 049 and 050 have separate documented closures.
+        protected_open_ids: tuple[int, ...] = (47, 48)
 
         for record_id in protected_open_ids:
             row = by_id.get(record_id)
@@ -1767,6 +1767,12 @@ class Validator:
                 "error_absolute": "0",
                 "error_pct": "0%",
             },
+            50: {
+                "actual": "0",
+                "error_direction": "under",
+                "error_absolute": "1",
+                "error_pct": "100%",
+            },
         }
 
         for (
@@ -1863,7 +1869,7 @@ class Validator:
                         ),
                     )
 
-        # Protect all numeric scoring fields of the closed November state.
+        # Protect all numeric scoring fields of the closed November states.
         for record_id, expected in protected_closed_records.items():
             row = by_id.get(record_id, {})
             for field in ("error_absolute", "error_pct"):
@@ -1883,8 +1889,8 @@ class Validator:
                     f"{len(ids)} records continuous "
                     f"from {min(ids):03d} through "
                     f"{max(ids):03d}; "
-                    "041-046 and 049 closed/scored; "
-                    "047, 048, and 050 open; "
+                    "041-046, 049 and 050 closed/scored; "
+                    "047 and 048 open; "
                     "041-050 registration provenance preserved"
                 ),
             )

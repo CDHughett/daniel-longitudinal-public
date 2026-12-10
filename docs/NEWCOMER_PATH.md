@@ -140,7 +140,7 @@ UDI canonically means **Unobstructed Delta Index**.
 
 It is an experimental directional prediction-error framework for eligible magnitude-based records. State and trajectory predictions are evaluated separately through concordance rather than forced into magnitude UDI.
 
-The prediction layer exists for calibration, not authority. The current register has **one closed November forecast (049)** and **three open ones (047, 048 and 050)**, alongside closed historical records 041–046. Artifact presence alone does not make a scored result. The 2026-10-19 prospective plan fixes DunedinPACE, SymphonyAge, DEXA and relative VO₂max scoring; mere source-file presence or familiar training does not prove improvement or Phase 2D eligibility.
+The prediction layer exists for calibration, not authority. The current register has **two closed November physical forecasts (049 and 050)** and **two open molecular forecasts (047 and 048)**, alongside closed historical records 041–046. Artifact presence alone does not make a scored result. The 2026-10-19 prospective plan fixes DunedinPACE, SymphonyAge, DEXA and relative VO₂max scoring; mere source-file presence or familiar training does not prove improvement or Phase 2D eligibility.
 
 ---
 
