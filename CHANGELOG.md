@@ -13,6 +13,11 @@ Biological interpretation belongs in `/reports`. This file records release-level
 
 ## [Unreleased]
 
+### December 10 VO₂ adjudication follow-up
+
+- Closed Model Error 050 as not supported: the authenticated November provider report shows 49 mL/kg/min versus the locked ≥52.0 condition. The participant confirmed completion, same protocol as August, and direct observation of the same-visit DEXA weight entered into the VO₂ system. The review records the evidence roles and remaining measurement limitations.
+- Protected the scored fields and updated the final November state concordance to 12/16. The previous 049 closure and the original locked registrations (including still-open 047–048), source binaries, weekly records, magnitude UDI and published release remain unchanged.
+
 ### December 10 November physical-source adjudication
 
 - Published a limited [source-adjudication record](snapshots/2026-11/physical-source-adjudication.md) and a DEXA-only partial snapshot row. Closed Model Error 049 as supported under the original rule; 050 remains open despite the observed provider VO₂ number because method and validity checks are incomplete. The molecular records 047–048 remain open.

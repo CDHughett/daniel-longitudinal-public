@@ -353,7 +353,7 @@ These measurements are discrete observations rather than daily time series.
 
 Different methods must not be treated as interchangeable merely because they describe a similar construct.
 
-Four November physical report artifacts (two DEXA images, a supplemental Tanita image and formal VO₂ PDF) are archived and checksum-registered in the [November epoch](../snapshots/2026-11/2026-11%20Epoch.md). A separate [physical-source review](../snapshots/2026-11/physical-source-adjudication.md) records a DEXA-only partial structured snapshot and closes 049. November VO₂ is transcribed in that review without scoring 050; November molecular outputs remain absent. August completed snapshot integration remains separate.
+Four November physical report artifacts (two DEXA images, a supplemental Tanita image and formal VO₂ PDF) are archived and checksum-registered in the [November epoch](../snapshots/2026-11/2026-11%20Epoch.md). A separate [physical-source review](../snapshots/2026-11/physical-source-adjudication.md) records a DEXA-only partial structured snapshot and closes 049. November VO₂ is transcribed separately in that review and record 050 is closed as not supported; November molecular outputs remain absent. August completed snapshot integration remains separate.
 
 ---
 

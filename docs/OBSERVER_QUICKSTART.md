@@ -117,7 +117,7 @@ Read:
 - [`../methodology/2026-11-snapshot-collection-plan.md`](../methodology/2026-11-snapshot-collection-plan.md)
 - [`../methodology/open_prediction_evaluation_plan_047_050.md`](../methodology/open_prediction_evaluation_plan_047_050.md)
 
-Check whether predictions were registered before outcomes, remained bounded and falsifiable, and stayed visible when wrong. **041–046 and 049 are closed; 047, 048 and 050 remain open.** Verify the 2026-10-19 registration, fixed source and precision rules, blank outcomes for open records, and the separate 049 adjudication. Only eligible closed outcomes enter concordance; state outcomes do not enter magnitude UDI.
+Check whether predictions were registered before outcomes, remained bounded and falsifiable, and stayed visible when wrong. **041–046, 049 and 050 are closed; 047 and 048 remain open.** Verify the 2026-10-19 registration, fixed source and precision rules, blank outcomes for open records, and the separate physical-source adjudications. Only eligible closed outcomes enter concordance; state outcomes do not enter magnitude UDI.
 
 For future model-error schema semantics, see:
 

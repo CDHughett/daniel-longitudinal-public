@@ -235,7 +235,7 @@ Evaluation rules for the **November 2026 records 047–050** are prospectively f
 
 Collection, preparation, source and missingness governance is separately recorded in [`methodology/2026-11-snapshot-collection-plan.md`](./methodology/2026-11-snapshot-collection-plan.md).
 
-The earlier [041–044 evaluation plan](./methodology/open_prediction_evaluation_plan_041_044.md), as well as 045 and 046, remains historical and protected after closure. The [November physical-source adjudication](./snapshots/2026-11/physical-source-adjudication.md) closes 049 and leaves 050 unscored. Records 047–048 remain open. Subsequent adjudication must preserve all registration fields, narratives and source-locked thresholds.
+The earlier [041–044 evaluation plan](./methodology/open_prediction_evaluation_plan_041_044.md), as well as 045 and 046, remains historical and protected after closure. The [November physical-source adjudication](./snapshots/2026-11/physical-source-adjudication.md) closes 049 as supported and 050 as not supported. Records 047–048 remain open. Subsequent adjudication must preserve all registration fields, narratives and source-locked thresholds.
 
 Prediction accuracy is not treated as proof of certainty.
 
