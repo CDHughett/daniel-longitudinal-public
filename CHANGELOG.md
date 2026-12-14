@@ -13,6 +13,10 @@ Biological interpretation belongs in `/reports`. This file records release-level
 
 ## [Unreleased]
 
+### December 14 first full device-week X follow-up
+
+- Two further Digital Wellbeing screens supply X app use for Dec 6–12: 43 minutes, 39 opens and zero notifications. Added verified source fingerprints and revised the [device-week totals and comparisons](docs/methodology/2026-12-14-first-full-post-transition-device-week.md). No inference about recovered time, purpose of use or physiology; structured study data and week lifecycle unchanged.
+
 ### December 14 W49 closeout / W50 rollover
 
 - Registered the exact retained private v1.43 workbook; appended seven daily and seven canonical sleep rows, thirteen completed training sessions, and one bounded context event without replacing historical rows. Public structured coverage reaches December 13 (308 daily/sleep each, 500 training, 65 context events). Scheduled Dec 11 LI rest is not a session.
