@@ -36,17 +36,17 @@ Specialized material such as model-error records, source provenance, testing art
 
 # Current archive state
 
-**Plain-language summary:** W48 closed as **preparatory-load reproducibility with variable recovery and emerging unilateral control**: seven B1 sessions (405 minutes, including 15 running minutes *within* B1), six LI sessions (270 minutes) and one scheduled LI rest completed the second reported preparatory cycle. Immediate familiar function remained available and unilateral step-up control reportedly improved, while overnight recovery was variable. W49 observes recovery-informed measured development and the first full project week after the December 3 resource-allocation pivot, without presuming progression, physiological benefit, durable adaptation, provider-result adjudication or Phase 2D declaration.
+**Plain-language summary:** W49 closed after one reported week of the expanded strength and structural workup: seven B1 sessions (400 minutes including 15 running minutes), six LI sessions (325 minutes), and one scheduled LI rest. Sleep length increased and the daily and overnight HRV averages were modestly lower. W50 tests repeatability of the existing block, without assuming adaptation, a causal effect of the resource-allocation pivot, or a new phase.
 
 The formal archive labels below preserve the precise phase/state vocabulary used by reports and validators.
 
 | Domain | Current state |
 |---|---|
 | Phase | **Phase 2 — Load Integration** |
-| Weekly operating posture | **Recovery-informed preparatory progression and resource-allocation follow-up** |
+| Weekly operating posture | **Repeatability of strength and structural expansion** |
 | Broader Phase 2 substate | **Consolidation / lock-in observation** |
-| Active weekly window | **2026-W49** |
-| Most recent closed window | **2026-W48** |
+| Active weekly window | **2026-W50** |
+| Most recent closed window | **2026-W49** |
 | Installed training architecture | **B1 + Load Integration** |
 | Open model-error records | **047, 048**; 041–046, 049 and 050 closed |
 | Record 043 | **closed / not supported — `overall_improvement_not_met` / over** |
@@ -57,13 +57,13 @@ Current-state anchors retained for repository validation:
 
 ```text
 Active weekly window:
-2026-W49
+2026-W50
 
 Most recent closed window:
-2026-W48
+2026-W49
 ```
 
-W48 completed 675 formal minutes across 13 completed sessions, including three five-minute running segments inside B1 and one scheduled Friday LI rest (not a session). Across W47–W48, 1,345 formal minutes and six standardized running exposures establish repeated reported execution, not equivalent recovery cost. The December 3 incidental five-minute walking extension was not prescribed progression. W48 retained less favorable overnight averages, two nights above the 460-minute monitoring target and preliminary subjective unilateral control improvement. W43–W47 remain historical observations; W49 is Active with no assigned result.
+W50 repeats the existing strength and structural expansion block, retaining the B1 and running reference and scheduled LI recovery. Report actual exposure and local/delayed response before selecting the next progression. The device-week intake remains separate. Read the [closed W49 report](./reports/2026-W49.md) or the [outcome-free W50 report](./reports/2026-W50.md).
 
 Term definitions: [`docs/CONCEPTS.md`](./docs/CONCEPTS.md)  
 Authoritative current detail: [`LATEST.md`](./LATEST.md)
@@ -73,14 +73,14 @@ Authoritative current detail: [`LATEST.md`](./LATEST.md)
 
 # Machine-readable core
 
-Public daily biomarkers and canonical sleep now cover 301 continuous records each through December 6, 2026. Training comprises 487 completed sessions through December 6, including thirteen W48 blocks; the scheduled December 4 LI rest is not a completed session. The context index totals 64 bounded events, most recently ending December 6, including the initial resource-allocation pivot and variable late-week recovery observations. The exact retained private v1.42 workbook is registered by hash but remains unpublished. Four November physical report artifacts remain separately checksum-registered; numerical results, molecular reports and Model Error scoring are not integrated by the weekly rollover.
+Public daily biomarkers and canonical sleep cover 308 continuous records each through December 13, 2026. Training comprises 500 completed sessions; the December 11 LI rest is not a session. The context index contains 65 bounded events through December 13. Private v1.43 is checksum-registered without publication. The November physical-source decisions remain separate from the weekly evidence.
 
 | Dataset | Unit | Coverage |
 |---|---|---|
-| [`data/daily_biomarkers_v1.csv`](./data/daily_biomarkers_v1.csv) | one row per represented day | 301 continuous rows through 2026-12-06 |
-| [`data/sleep_longitudinal_v1.csv`](./data/sleep_longitudinal_v1.csv) | one governed wake-date row | 301 continuous rows through 2026-12-06 |
-| [`data/training_blocks_v1.csv`](./data/training_blocks_v1.csv) | one row per completed session/block | 487 rows through 2026-12-06 |
-| [`data/context_events_v1.csv`](./data/context_events_v1.csv) | one bounded context event | 64 rows through 2026-12-06 |
+| [`data/daily_biomarkers_v1.csv`](./data/daily_biomarkers_v1.csv) | one row per represented day | 308 continuous rows through 2026-12-13 |
+| [`data/sleep_longitudinal_v1.csv`](./data/sleep_longitudinal_v1.csv) | one governed wake-date row | 308 continuous rows through 2026-12-13 |
+| [`data/training_blocks_v1.csv`](./data/training_blocks_v1.csv) | one row per completed session/block | 500 rows through 2026-12-13 |
+| [`data/context_events_v1.csv`](./data/context_events_v1.csv) | one bounded context event | 65 rows through 2026-12-13 |
 
 Training is session-indexed: a represented day with zero completed training sessions does not require a synthetic training row.
 

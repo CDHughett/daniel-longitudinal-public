@@ -13,6 +13,12 @@ Biological interpretation belongs in `/reports`. This file records release-level
 
 ## [Unreleased]
 
+### December 14 W49 closeout / W50 rollover
+
+- Registered the exact retained private v1.43 workbook; appended seven daily and seven canonical sleep rows, thirteen completed training sessions, and one bounded context event without replacing historical rows. Public structured coverage reaches December 13 (308 daily/sleep each, 500 training, 65 context events). Scheduled Dec 11 LI rest is not a session.
+- [Closed W49](reports/2026-W49.md) and [opened W50](reports/2026-W50.md) on the existing block’s second observation week. W49: 400 B1 minutes with 15 minutes running within B1, 325 LI minutes, 725 combined; mean sleep 7h54m and mixed recovery. W49’s prospective text remains historical.
+- [Logged the early wake comparison](docs/methodology/2026-12-14-resource-allocation-pivot-w49-checkpoint.md) alongside a [separate Dec 6–12 phone source intake](docs/methodology/2026-12-14-first-full-post-transition-device-week.md). Nine supplied-file identities were hashed; no X zero, exact daily counts or task-level attribution were inferred. Original source bytes, full private narrative, November scoring/locks, phase state, prior audits, tag, release and DOIs unchanged.
+
 ### December 10 VO₂ adjudication follow-up
 
 - Closed Model Error 050 as not supported: the authenticated November provider report shows 49 mL/kg/min versus the locked ≥52.0 condition. The participant confirmed completion, same protocol as August, and direct observation of the same-visit DEXA weight entered into the VO₂ system. The review records the evidence roles and remaining measurement limitations.
