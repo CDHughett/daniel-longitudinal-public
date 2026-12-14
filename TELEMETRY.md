@@ -61,3 +61,5 @@ Where there is any conflict between informal public commentary and the governed 
 ## Dated evidence follow-up — 2026-12-07
 
 The [initial Batch 5 follow-up](./docs/methodology/2026-12-07-resource-allocation-pivot-initial-followup.md) documents the completed mixed Nov 29–Dec 5 device week, private screenshot identities, comparison to the historical baseline and earlier partial capture, increased YouTube exposure, and bounded initial physiological/ordinary-life observations through Dec 6. The original December 3 status records the initial intention, not an outcome. Device activity changes are descriptive; no task-specific ChatGPT attribution, recovered time, permanent platform disposition or physiological benefit is established. The informal telemetry layer remains inactive and governed reporting continues.
+
+The [December 10 early checkpoint and W49 follow-up](docs/methodology/2026-12-14-resource-allocation-pivot-w49-checkpoint.md) report bounded wake observations through the W49 closeout. The separate December 6–12 device interval remains pending source intake; no device totals, recovered time or causal effects were assigned.

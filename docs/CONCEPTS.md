@@ -212,7 +212,7 @@ It may change from week to week without changing the declared phase or the broad
 
 A weekly operating posture organizes what the archive is currently watching; it does not by itself declare progression, a new substate, or a new phase.
 
-In active W49, *recovery-informed preparatory progression and resource-allocation follow-up* means observing recovery reassessment, any separately documented development of training and movement capability around recognizable reference exposures, and the changed ordinary-life context without presuming progression or benefit. Closed W48 documents **preparatory-load reproducibility with variable recovery and emerging unilateral control**, W47 **preserved functional economy under structured concurrent expansion**, W46 **controlled re-entry with selective expansion**, W45 **controlled restraint**, W44 **consolidated reintegration** and W43 **conditional restoration**. None establishes durable adaptation, unrestricted lumbar reserve, formal Phase 2D or a scored November prediction.
+In active W50, *repeatability of strength and structural expansion* means observing a second week of the existing block before selecting another change. W49 recorded initial immediate tolerance and mixed recovery, not consolidated adaptation. W48’s preparatory reference and earlier restoration/re-entry records remain historical evidence. Weekly operating posture is narrower than the Phase 2 consolidation and lock-in state.
 
 ---
 
@@ -475,7 +475,7 @@ Operating substate:
 Consolidation / lock-in observation
 
 Weekly operating posture:
-Recovery-informed preparatory progression and resource-allocation follow-up
+Repeatability of strength and structural expansion
 
 Phase 2D:
 undeclared

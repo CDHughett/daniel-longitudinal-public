@@ -101,9 +101,9 @@ Look for unresolved findings, corrected findings, source conflicts, and restrict
 
 Start with:
 
-[`../reports/2026-W48.md`](../reports/2026-W48.md)
+[`../reports/2026-W49.md`](../reports/2026-W49.md)
 
-Examine November 30–December 6's seven daily biomarker rows, seven canonical sleep records and thirteen completed training-session records. W48 preserves the original Active question and December 3 amendment and closes as **preparatory-load reproducibility with variable recovery and emerging unilateral control** after seven B1, six LI and one scheduled LI rest. Fifteen running minutes were recorded *within* three B1 sessions; the week totals **675 formal minutes**. Daily HRV averaged **66.1 ms**, separate overnight HRV **66.9 ms**, and sleep **7h29m**. Late-week recovery variability, low-confidence REM, preliminary unilateral control improvement and the dated context transition remain visible. Familiar execution does not establish biological improvement or full mechanical clearance. Compare [W47's first preparatory cycle](../reports/2026-W47.md) with [W49's outcome-free Active question](../reports/2026-W49.md).
+Audit W49’s original opening question separately from its dated closeout. Reproduce seven B1 sessions (400 minutes, including 15 running minutes), six LI sessions (325 minutes), 725 formal minutes, and the Dec 11 LI-rest exclusion. Verify 65.4 ms daily HRV, separate 65.9 ms overnight HRV, and 7h54m mean sleep. Compare the [W48 reference](../reports/2026-W48.md) with [W50’s outcome-free opening](../reports/2026-W50.md). The distinct phone interval has no newly assigned result.
 
 The point is to see how the archive moves from recorded values and observations toward bounded retrospective interpretation.
 

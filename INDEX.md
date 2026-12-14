@@ -32,16 +32,16 @@ Active phase:
 Phase 2 — Load Integration
 
 Weekly operating posture:
-Recovery-informed preparatory progression and resource-allocation follow-up
+Repeatability of strength and structural expansion
 
 Broader Phase 2 substate:
 Consolidation / lock-in observation
 
 Active weekly window:
-2026-W49
+2026-W50
 
 Most recent closed window:
-2026-W48
+2026-W49
 
 Open model-error records:
 047, 048 (prospectively locked November molecular forecasts; unscored)
@@ -139,8 +139,9 @@ November's four physical measurement files are archived under [`snapshots/2026-1
 # Reports
 
 - [`reports/README.md`](./reports/README.md) — report lifecycle
-- [`reports/2026-W49.md`](./reports/2026-W49.md) — current active report / recovery-informed preparatory progression and resource-allocation follow-up
-- [`reports/2026-W48.md`](./reports/2026-W48.md) — most recent closed report / preparatory-load reproducibility with variable recovery and emerging unilateral control
+- [`reports/2026-W50.md`](./reports/2026-W50.md) — current active report / Repeatability of strength and structural expansion
+- [`reports/2026-W49.md`](./reports/2026-W49.md) — most recent closed report / first strength and structural expansion week completed with preserved aerobic execution and mixed recovery
+- [`reports/2026-W48.md`](./reports/2026-W48.md) — earlier closed report / preparatory-load reproducibility with variable recovery and emerging unilateral control
 - [`reports/2026-W47.md`](./reports/2026-W47.md) — earlier preserved functional economy under structured concurrent expansion
 - [`reports/2026-W46.md`](./reports/2026-W46.md) — preceding closed report / controlled re-entry with selective expansion
 - [`reports/2026-W45.md`](./reports/2026-W45.md) — preceding controlled-restraint closeout

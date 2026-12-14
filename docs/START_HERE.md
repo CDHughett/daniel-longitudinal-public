@@ -59,7 +59,7 @@ broader operating substate
 Consolidation / lock-in observation
         ↓
 weekly operating posture
-Recovery-informed preparatory progression and resource-allocation follow-up
+Repeatability of strength and structural expansion
         ↓
 session-level observations
 actual familiar B1/LI, separable post-B1 running, next-day recovery and lumbar response
@@ -72,7 +72,7 @@ In plain language:
 - the **weekly operating posture** is the narrower question being watched right now
 - **session-level observations** describe what happened in particular sessions or contexts
 
-Evidence at a lower level does not automatically promote the level above it. W40 documented controlled expansion, W41–W42 conditional repeatability and selective continuity, W43 conditional restoration, and W44 consolidated reintegration. W45 closed as **controlled restraint**, W46 as **controlled re-entry with selective expansion**, W47 as **preserved functional economy under structured concurrent expansion**, and W48 as **preparatory-load reproducibility with variable recovery and emerging unilateral control**: two reported preparatory cycles completed, subjective unilateral control improved and overnight recovery remained variable. Active W49 observes recovery-informed development and resource-allocation follow-up without inventing outcomes, unrestricted lumbar clearance, Model Error scoring or Phase 2D.
+Evidence at a lower level does not automatically promote the level above it. W48 reproduced the preparatory workup with variable recovery. [W49](../reports/2026-W49.md) completed the first strength and structural expansion week with recognizable aerobic execution and mixed recovery. [Active W50](../reports/2026-W50.md) observes repeatability of the current block without presuming a gain, automatic escalation, new prediction score or Phase 2D.
 
 Recurring terms are defined in [`docs/CONCEPTS.md`](./CONCEPTS.md).
 
