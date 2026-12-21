@@ -59,7 +59,7 @@ broader operating substate
 Consolidation / lock-in observation
         ↓
 weekly operating posture
-Repeatability of strength and structural expansion
+Running development with the strength reference held
         ↓
 session-level observations
 actual familiar B1/LI, separable post-B1 running, next-day recovery and lumbar response
@@ -72,7 +72,7 @@ In plain language:
 - the **weekly operating posture** is the narrower question being watched right now
 - **session-level observations** describe what happened in particular sessions or contexts
 
-Evidence at a lower level does not automatically promote the level above it. W48 reproduced the preparatory workup with variable recovery. [W49](../reports/2026-W49.md) completed the first strength and structural expansion week with recognizable aerobic execution and mixed recovery. [Active W50](../reports/2026-W50.md) observes repeatability of the current block without presuming a gain, automatic escalation, new prediction score or Phase 2D.
+Evidence at a lower level does not automatically promote the level above it. [W50](../reports/2026-W50.md) completed the second expansion week with retained immediate execution and less favorable average recovery. [Active W51](../reports/2026-W51.md) observes the current running reference around familiar strength work without presuming progression or a phase change.
 
 Recurring terms are defined in [`docs/CONCEPTS.md`](./CONCEPTS.md).
 

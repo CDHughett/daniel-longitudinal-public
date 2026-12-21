@@ -75,9 +75,9 @@ The private-source manifest registers SHA-256 only when the exact retained priva
 
 Open the most recent closed report:
 
-[`../reports/2026-W49.md`](../reports/2026-W49.md)
+[`../reports/2026-W50.md`](../reports/2026-W50.md)
 
-Audit W49’s original opening question separately from its dated closeout. Reproduce seven B1 sessions (400 minutes, including 15 running minutes), six LI sessions (325 minutes), 725 formal minutes, and the Dec 11 LI-rest exclusion. Verify 65.4 ms daily HRV, separate 65.9 ms overnight HRV, and 7h54m mean sleep. Compare the [W48 reference](../reports/2026-W48.md) with [W50’s outcome-free opening](../reports/2026-W50.md). The distinct phone interval has no newly assigned result.
+Audit W50’s original opening question separately from its dated closeout. Reproduce seven B1 sessions (400 minutes including 15 running minutes), six LI sessions (305 minutes), 705 formal minutes, and the Dec 18 LI-rest exclusion. Verify 60.7 ms daily HRV, 61.6 ms overnight HRV and 7h40m mean sleep. Compare the [W49 reference](../reports/2026-W49.md) with [W51’s outcome-free opening](../reports/2026-W51.md). The differently bounded phone week has no newly assigned result.
 
 Ask whether the report:
 
@@ -136,7 +136,7 @@ Read:
 
 Look for whether corrections, phase decisions, prediction closure, and source conflicts are handled under declared rules rather than outcome preference.
 
-When `LATEST.md` uses the weekly operating posture `Repeatability of strength and structural expansion` while `PHASE_MAP.md` retains `Consolidation / lock-in observation`, the former is W50’s narrower open question. W49 immediate execution and mixed recovery do not establish durable adaptation, pivot benefit or formal Phase 2D.
+When `LATEST.md` uses `Running development with the strength reference held` while `PHASE_MAP.md` retains `Consolidation / lock-in observation`, read the first as W51’s narrower question. The observed W50 execution and lower average recovery do not establish formal Phase 2D.
 
 ---
 

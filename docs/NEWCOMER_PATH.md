@@ -101,9 +101,9 @@ Look for unresolved findings, corrected findings, source conflicts, and restrict
 
 Start with:
 
-[`../reports/2026-W49.md`](../reports/2026-W49.md)
+[`../reports/2026-W50.md`](../reports/2026-W50.md)
 
-Audit W49’s original opening question separately from its dated closeout. Reproduce seven B1 sessions (400 minutes, including 15 running minutes), six LI sessions (325 minutes), 725 formal minutes, and the Dec 11 LI-rest exclusion. Verify 65.4 ms daily HRV, separate 65.9 ms overnight HRV, and 7h54m mean sleep. Compare the [W48 reference](../reports/2026-W48.md) with [W50’s outcome-free opening](../reports/2026-W50.md). The distinct phone interval has no newly assigned result.
+Audit W50’s original opening question separately from its dated closeout. Reproduce seven B1 sessions (400 minutes including 15 running minutes), six LI sessions (305 minutes), 705 formal minutes, and the Dec 18 LI-rest exclusion. Verify 60.7 ms daily HRV, 61.6 ms overnight HRV and 7h40m mean sleep. Compare the [W49 reference](../reports/2026-W49.md) with [W51’s outcome-free opening](../reports/2026-W51.md). The differently bounded phone week has no newly assigned result.
 
 The point is to see how the archive moves from recorded values and observations toward bounded retrospective interpretation.
 

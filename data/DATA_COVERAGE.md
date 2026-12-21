@@ -32,10 +32,10 @@ A provider export may improve provenance without becoming the canonical analytic
 
 | Domain | Current coverage | Notes |
 |---|---|---|
-| Daily biomarkers / subjective state | **Structured longitudinal** | `daily_biomarkers_v1.csv`; 308 continuous daily rows, 2026-02-09 through 2026-12-13 |
-| Training exposure | **Structured longitudinal** | `training_blocks_v1.csv`; 500 session rows through 2026-12-13 |
-| Context / perturbation events | **Structured event index** | `context_events_v1.csv`; 65 bounded events through 2026-12-13 |
-| Sleep | **Structured longitudinal + source-preserved historical coverage** | Canonical curated sleep has 308 continuous daily rows through 2026-12-13; broader RingConn episode export retained separately |
+| Daily biomarkers / subjective state | **Structured longitudinal** | `daily_biomarkers_v1.csv`; 315 continuous daily rows, 2026-02-09 through 2026-12-20 |
+| Training exposure | **Structured longitudinal** | `training_blocks_v1.csv`; 513 session rows through 2026-12-20 |
+| Context / perturbation events | **Structured event index** | `context_events_v1.csv`; 66 bounded events through 2026-12-20 |
+| Sleep | **Structured longitudinal + source-preserved historical coverage** | Canonical curated sleep has 315 continuous daily rows through 2026-12-20; broader RingConn episode export retained separately |
 | Recovery / vital signs | **Structured + narrative + source-preserved** | HRV, resting HR, daily average HR, sleep HR, SpO₂ and related signals appear across curated data, reports, screenshots and direct exports |
 | Body composition | **Snapshot-based** | DEXA, Bod Pod and scale-weight measurements occur at discrete intervals using differing methods |
 | Blood biomarkers | **Snapshot-based** | Periodic laboratory panels; not every private health source is public |
@@ -60,8 +60,8 @@ File:
 Current coverage:
 
 ```text
-2026-02-09 through 2026-12-13
-308 continuous daily rows
+2026-02-09 through 2026-12-20
+315 continuous daily rows
 ```
 
 The dataset includes source-transcribed measurements such as bodyweight and cardiovascular telemetry plus bounded subjective-state fields and compact context tags.
@@ -81,11 +81,11 @@ File:
 Current coverage:
 
 ```text
-2026-02-09 through 2026-12-13
-500 session rows
+2026-02-09 through 2026-12-20
+513 session rows
 ```
 
-Multiple sessions may occur on one date. W49 adds seven B1 and six LI sessions (13 total); the scheduled December 11 LI rest generates no completed row. Three runs totaling 15 minutes are inside 400 B1 minutes, not separate training sessions. Earlier planned rest and incidental B1 changes remain historical context. Mileage and load are not independently verified physiological dose.
+Multiple sessions may occur on one date. W50 adds seven B1 and six LI sessions. Dec 18 scheduled LI rest and supplementary hip mobility are not completed formal sessions. Fifteen minutes of running are included in the 400 B1 minutes.
 
 The dataset preserves historical protocol transitions, B1, Load Integration, recovery variants and structured recreation where source-supported.
 
@@ -102,12 +102,12 @@ File:
 Current coverage:
 
 ```text
-65 bounded event rows
+66 bounded event rows
 represented interval begins 2026-02-09
-latest current event ends 2026-12-13
+latest current event ends 2026-12-20
 ```
 
-This is an event index, not a diary. W49 adds `2026-12-07-01`, the bounded first week of strength and structural expansion. The earlier Dec 3 pivot and Dec 4 recovery events remain bounded to W48. An absorbed state concerns reported function, not a causal effect, physiological benefit or resolved tissue limitation.
+This is an event index, not a diary. W50 adds the bounded second strength and structural expansion week (2026-12-14-01), without revising the W49 event or earlier pivot records.
 
 It captures context that materially improves interpretation of training availability, measurement conditions, recovery, protocol state, portability, model-error evaluation or source reconciliation.
 
@@ -190,13 +190,13 @@ The aligned daily machine-readable interval currently begins at:
 The current public daily/sleep structured layer is populated through:
 
 ```text
-2026-12-13
+2026-12-20
 ```
 
 The latest completed training session is represented on:
 
 ```text
-2026-12-13
+2026-12-20
 ```
 
 Different datasets may have different row counts because their unit of observation differs.
@@ -212,7 +212,7 @@ context events: zero-to-many bounded event rows per date/interval
 
 # Private Daniel Dataset Provenance
 
-The historical daily/training/event layer was retrospectively backfilled from private `Daniel_Dataset_v1.0` through `v1.33`. Internal W40–W49 extracts were appended under source governance. Latest retained `Daniel_Dataset_v1.43` covers December 7–13, 2026 (379,436 bytes; SHA-256 `6941f2c9e4eb0671ae162d2911887ae7c035f3fdda123a86cf7399b73b3428c9`). Earlier identities remain registered. Private workbooks and complete narratives remain unpublished.
+The historical daily/training/event layer was retrospectively backfilled from private `Daniel_Dataset_v1.0` through `v1.33`. Internal W40–W50 extracts were appended under source governance. Latest retained `Daniel_Dataset_v1.44` covers December 14–20, 2026 (477,946 bytes; SHA-256 `e5ab2554334a1b468daaaf2a0fea8e1e7e242d199c4074ea4a63748df01c60d5`). Earlier identities remain registered. Private workbooks and complete narratives remain unpublished.
 
 Row-level provenance is retained through `source_ref`.
 
@@ -324,8 +324,8 @@ Canonical sleep:
 Current public interval:
 
 ```text
-2026-02-09 through 2026-12-13
-308 continuous daily records
+2026-02-09 through 2026-12-20
+315 continuous daily records
 ```
 
 Known field-level quality restrictions remain documented in:
