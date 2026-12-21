@@ -49,7 +49,7 @@ Checks the newest completed weekly closeout against the committed public structu
 The validator dynamically derives the latest active report and immediately preceding closed report, then checks:
 
 - standardized Active/Closed lifecycle state
-- contiguous seven-day observation windows
+- contiguous seven-day observation windows and correct internal labels from the December 2026 year boundary onward
 - seven daily-biomarker rows and seven canonical sleep rows for the closed window
 - the closed report's `Structured Weekly Metrics` arithmetic for bodyweight, HRV, heart-rate, sleep, and completed training
 - B1 / Load Integration session counts and reported exposure notes
@@ -100,4 +100,6 @@ A pass means the implemented mechanical/semantic/coherence checks passed. It doe
 
 `.github/workflows/validate.yml` runs all five validators on pushes to `main`, on pull requests, and by manual workflow dispatch.
 
-The workflow is intentionally lightweight and read-only.
+Pull requests also compare the proposed merge's committed bytes to the exact base commit for the four structured CSVs and private-source manifest using `tools/validate_append_only.py`. New rows can append; changing, deleting, or reordering existing bytes fails. The check does not replace schema validation or certify new observations. See [the verification guide](../VERIFICATION.md#pull-request-history-check) for correction handling.
+
+The workflow is read-only. Run the regression tests locally with `python -m unittest discover -s tools -p 'test_*.py'`.

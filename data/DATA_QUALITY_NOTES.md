@@ -2,7 +2,7 @@
 
 **Status:** Active  
 **Created:** 2026-07-11  
-**Last updated:** 2026-09-21
+**Last updated:** 2026-12-21
 **Scope:** Known data-quality questions requiring source reconciliation or analytical restriction
 
 ---
@@ -1434,6 +1434,18 @@ This is a source-role preservation note, not a biological correction and not evi
 
 ---
 
+# DQ-012 — July Instructional Pull-Up Event Date
+
+**Opened:** 2026-12-21
+
+**Status:** Open; conflicting event dates, no correction authorized.
+
+The [structured context event](./context_events_v1.csv#L33) records July 9, 2026. The accessible working copy of the v1.21 workbook also places related material under July 9 in Daily Biomarkers, Training Blocks, and Weekly Summary. The [July 15 audit](../docs/audits/2026-07-15-wednesday-audit.md#instructional-pull-up-event-date) and [locked prediction plan](../methodology/open_prediction_evaluation_plan_041_044.md) instead state July 10; July 11 was the audit date, not an additional observation. The working copy inspected was not byte-identical to the registered closed workbook, so this comparison does not settle the date.
+
+Keep the existing records and the locked plan unchanged. Treat these references as one early-July candidate observation, not evidence of repeated performance on multiple dates. This uncertainty does not change record 042's evaluation. To resolve the date, reconcile the registered closed v1.21 workbook or independently dated contemporaneous evidence against the audit's date assignment before proposing a source-backed correction.
+
+---
+
 # Current Dataset Disposition
 
 No data-quality correction to [`sleep_longitudinal_v1.csv`](./sleep_longitudinal_v1.csv) is authorized by this document. Routine governed weekly appends are separate from DQ correction authority.
@@ -1452,6 +1464,7 @@ Current disposition:
 - DQ-009 August 17 morning weight — corrected; `234.1 lb` controls and the W33 `235.4 lb` mean is unchanged
 - DQ-010 August TruDiagnostic metadata roles — source-role reconciled; contemporaneous 2026-08-17 05:37 collection record controls date/time and preparation conditions while provider administrative metadata remain preserved
 - DQ-011 2026-09-08 daily resting heart rate — open; recorded `64 bpm` remains preserved pending originating-source verification
+- DQ-012 July instructional pull-up event date — open; use “early July” for interpretation pending source reconciliation
 
 The curated rows remain:
 

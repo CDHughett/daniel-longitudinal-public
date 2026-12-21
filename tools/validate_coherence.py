@@ -24,6 +24,8 @@ import re
 import sys
 from pathlib import Path
 
+from weekly_report_index import weekly_reports
+
 ROOT = Path(__file__).resolve().parents[1]
 
 VERSION = "1.1.0"
@@ -32,7 +34,6 @@ ALL_VERSIONS_DOI = "10.5281/zenodo.20815611"
 FROZEN_RELEASE_COMMIT = "92126e1cc882c3822d9e03b30b11cfc1d30b4fbb"
 BROADER_SUBSTATE = "Consolidation / lock-in observation"
 
-WEEK_RE = re.compile(r"^(\d{4})-W(\d{2})\.md$")
 STATUS_RE = re.compile(r"^\*\*Status:\*\*\s*(Active|Closed)\s*$", re.MULTILINE)
 POSTURE_RE = re.compile(r"^\*\*Weekly posture:\*\*\s*(.+?)\s*$", re.MULTILINE)
 
@@ -49,22 +50,14 @@ def require(errors: list[str], condition: bool, message: str) -> None:
 def current_weekly_state(errors: list[str]) -> tuple[str, str, str]:
     """Derive active/prior report IDs and the active weekly posture."""
 
-    report_dir = ROOT / "reports"
-    weekly: list[tuple[int, int, Path]] = []
-
-    for path in report_dir.glob("2026-W*.md"):
-        match = WEEK_RE.match(path.name)
-        if match:
-            weekly.append((int(match.group(1)), int(match.group(2)), path))
-
-    weekly.sort()
+    weekly = weekly_reports(ROOT / "reports")
 
     if len(weekly) < 2:
         errors.append("weekly lifecycle: fewer than two standardized weekly reports found")
         return "", "", ""
 
-    active_path = weekly[-1][2]
-    closed_path = weekly[-2][2]
+    active_path = weekly[-1]
+    closed_path = weekly[-2]
     active_text = active_path.read_text(encoding="utf-8-sig")
     closed_text = closed_path.read_text(encoding="utf-8-sig")
 

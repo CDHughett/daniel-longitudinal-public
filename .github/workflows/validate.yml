@@ -18,6 +18,10 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
       - name: Set up Python
         uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
@@ -37,3 +41,14 @@ jobs:
 
       - name: Run post-release coherence validator
         run: python tools/validate_coherence.py
+
+      - name: Test archive guardrails
+        run: python -m unittest discover -s tools -p 'test_*.py'
+
+      - name: Check append-only CSV history against the PR base
+        if: github.event_name == 'pull_request'
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          # The checked-out SHA is GitHub's proposed merge result, not the branch tip.
+          python tools/validate_append_only.py "$PR_BASE_SHA" "$GITHUB_SHA"
