@@ -13,6 +13,12 @@ Biological interpretation belongs in `/reports`. This file records release-level
 
 ## [Unreleased]
 
+### December 21 W50 closeout / W51 rollover
+
+- Registered the exact retained private v1.44 workbook. Appended seven daily and canonical sleep rows each, thirteen completed sessions and one bounded context event. The original historical CSV bytes are preserved. Live coverage through Dec 20: 315 daily and sleep rows each, 513 completed sessions, 66 context events.
+- [Closed W50](reports/2026-W50.md) at 705 formal minutes with 15 running minutes counted inside B1. [Opened W51](reports/2026-W51.md) without outcomes. [Source and rollover audit](docs/audits/2026-12-21-w50-w51-post-weekly-rollover-audit.md).
+- Private workbook, full narrative and raw phone evidence stay unpublished. No phase change, prediction change, frozen artifact or release/DOI change.
+
 ### December 14 first full device-week X follow-up
 
 - Two further Digital Wellbeing screens supply X app use for Dec 6–12: 43 minutes, 39 opens and zero notifications. Added verified source fingerprints and revised the [device-week totals and comparisons](docs/methodology/2026-12-14-first-full-post-transition-device-week.md). No inference about recovered time, purpose of use or physiology; structured study data and week lifecycle unchanged.

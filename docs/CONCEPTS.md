@@ -212,7 +212,7 @@ It may change from week to week without changing the declared phase or the broad
 
 A weekly operating posture organizes what the archive is currently watching; it does not by itself declare progression, a new substate, or a new phase.
 
-In active W50, *repeatability of strength and structural expansion* means observing a second week of the existing block before selecting another change. W49 recorded initial immediate tolerance and mixed recovery, not consolidated adaptation. W48’s preparatory reference and earlier restoration/re-entry records remain historical evidence. Weekly operating posture is narrower than the Phase 2 consolidation and lock-in state.
+In active W51, *Running development with the strength reference held* keeps the existing running exposure as the initial comparison and reserves progression for a later decision. W50 showed repeated immediate function and less favorable average recovery; this weekly posture is narrower than Phase 2 consolidation and lock-in.
 
 ---
 
@@ -475,7 +475,7 @@ Operating substate:
 Consolidation / lock-in observation
 
 Weekly operating posture:
-Repeatability of strength and structural expansion
+Running development with the strength reference held
 
 Phase 2D:
 undeclared
