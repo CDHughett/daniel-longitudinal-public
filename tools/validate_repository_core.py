@@ -25,6 +25,8 @@ from collections import Counter
 from dataclasses import asdict, dataclass
 from datetime import date, timedelta
 from pathlib import Path, PurePosixPath
+
+from weekly_report_index import next_report_name, weekly_reports
 from typing import Sequence
 from urllib.parse import unquote, urlsplit
 
@@ -99,10 +101,6 @@ MARKDOWN_LINK_RE = re.compile(
 
 HEADING_RE = re.compile(
     r"^(#{1,6})\s+(.+?)\s*#*\s*$"
-)
-
-WEEK_RE = re.compile(
-    r"^2026-W(\d{2})\.md$"
 )
 
 FENCE_RE = re.compile(
@@ -902,55 +900,23 @@ class Validator:
     def check_weekly_reports(self) -> None:
         check = "weekly reports"
 
-        report_dir = self.root / "reports"
+        weekly = weekly_reports(self.root / "reports")
+        missing = []
+        if not weekly:
+            self.report.error(check, "No standardized weekly reports found")
 
-        weekly = sorted(
-            (
-                path
-                for path
-                in report_dir.glob("2026-W*.md")
-                if WEEK_RE.match(path.name)
-            ),
-            key=lambda path: int(
-                WEEK_RE.match(
-                    path.name
-                ).group(1)
-            ),
-        )
-
-        numbers = [
-            int(
-                WEEK_RE.match(
-                    path.name
-                ).group(1)
-            )
-            for path in weekly
-        ]
-
-        missing: list[int] = []
-
-        if numbers:
-            missing = [
-                number
-                for number
-                in range(
-                    min(numbers),
-                    max(numbers) + 1,
+        for i, path in enumerate(weekly):
+            try:
+                expected_next = next_report_name(path.name)
+            except ValueError as exc:
+                missing.append(path.name)
+                self.report.error(check, str(exc))
+                continue
+            if i + 1 < len(weekly) and weekly[i + 1].name != expected_next:
+                missing.append(expected_next)
+                self.report.error(
+                    check, f"Expected {expected_next} after {path.name}; got {weekly[i + 1].name}"
                 )
-                if number not in numbers
-            ]
-
-        if missing:
-            self.report.error(
-                check,
-                (
-                    "Missing weekly report(s): "
-                    + ", ".join(
-                        f"W{x:02d}"
-                        for x in missing
-                    )
-                ),
-            )
 
         active: list[str] = []
 
@@ -987,8 +953,8 @@ class Validator:
                     check,
                     "No weekly report is explicitly marked Active",
                 )
-        elif numbers:
-            expected_active = f"2026-W{max(numbers):02d}.md"
+        elif weekly:
+            expected_active = weekly[-1].name
             if active[0] != expected_active:
                 self.report.error(
                     check,
@@ -1009,8 +975,7 @@ class Validator:
                 check,
                 (
                     f"{len(weekly)} reports continuous "
-                    f"from W{min(numbers):02d} through "
-                    f"W{max(numbers):02d}; "
+                    f"from {weekly[0].stem} through {weekly[-1].stem}; "
                     f"active={active_text}"
                 ),
             )
@@ -1027,15 +992,7 @@ class Validator:
         check = "current state surfaces"
         failures = 0
 
-        report_dir = self.root / "reports"
-        weekly = sorted(
-            (
-                path
-                for path in report_dir.glob("2026-W*.md")
-                if WEEK_RE.match(path.name)
-            ),
-            key=lambda path: int(WEEK_RE.match(path.name).group(1)),
-        )
+        weekly = weekly_reports(self.root / "reports")
 
         if len(weekly) < 2:
             self.report.error(

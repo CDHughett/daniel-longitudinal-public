@@ -10,6 +10,22 @@ This is a governed, DOI-preserved, single-subject longitudinal observational arc
 
 ---
 
+## A Worked Example: One Visit, Two Outcomes
+
+Before the November 16 tests, the study recorded two separate predictions:
+
+| Record | Threshold set before testing | Provider result | Score |
+| --- | --- | --- | --- |
+| 049, DEXA | Fat mass ≤36 lb **and** lean mass ≥183 lb | 33.5 lb fat; 184 lb lean | Supported |
+| 050, walking VO₂max test | Relative VO₂max ≥52 mL/kg/min | 49 mL/kg/min | Not supported |
+
+Both results stay in the archive. The DEXA hit does not rescue the VO₂max miss, and neither score by itself establishes why the result changed. Compare the [locked criteria](../methodology/open_prediction_evaluation_plan_047_050.md) with the [source adjudication](../snapshots/2026-11/physical-source-adjudication.md).
+
+- **Reproduce the published snapshot:** start with the [frozen v1.1.0 release notes](./releases/v1.1.0.md), which identify the exact release commit and version DOI. The September snapshot predates these November outcomes.
+- **Inspect the current study:** start with [LATEST](../LATEST.md) and the [current coverage table](../data/DATA_COVERAGE.md).
+
+---
+
 ## What This Is
 
 - a public longitudinal archive

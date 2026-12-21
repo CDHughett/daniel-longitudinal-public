@@ -22,13 +22,14 @@ from datetime import date, timedelta
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
+from weekly_report_index import CALENDAR_RULE_START, week_label, weekly_reports
+
 REPORT_DIR = Path("reports")
 DAILY_PATH = Path("data/daily_biomarkers_v1.csv")
 SLEEP_PATH = Path("data/sleep_longitudinal_v1.csv")
 TRAINING_PATH = Path("data/training_blocks_v1.csv")
 MANIFEST_PATH = Path("data/source_provenance/daniel_dataset_private_manifest.csv")
 
-REPORT_NAME = re.compile(r"^(\d{4})-W(\d{2})\.md$")
 STATUS = re.compile(r"^\*\*Status:\*\*\s*(Active|Closed)\s*$", re.MULTILINE)
 WINDOW = re.compile(
     r"^\*\*Observation window:\*\*\s*(\d{4}-\d{2}-\d{2})\s+through\s+"
@@ -138,19 +139,13 @@ def report_meta(path: Path, results: Results) -> tuple[str | None, date | None, 
 def validate(root: Path) -> Results:
     results = Results()
 
-    reports: list[tuple[int, int, Path]] = []
-    for path in (root / REPORT_DIR).glob("*.md"):
-        match = REPORT_NAME.match(path.name)
-        if match:
-            reports.append((int(match.group(1)), int(match.group(2)), path))
-    reports.sort()
+    reports = weekly_reports(root / REPORT_DIR)
 
     if len(reports) < 2:
         results.error("fewer than two standardized weekly reports found")
         return results
 
-    _, _, active_path = reports[-1]
-    _, _, closed_path = reports[-2]
+    closed_path, active_path = reports[-2:]
 
     active_status, active_start, active_end, _ = report_meta(active_path, results)
     closed_status, closed_start, closed_end, closed_text = report_meta(closed_path, results)
@@ -159,6 +154,14 @@ def validate(root: Path) -> Results:
         results.error(f"{active_path.name}: latest report must be Active, got {active_status!r}")
     if closed_status != "Closed":
         results.error(f"{closed_path.name}: immediately prior report must be Closed, got {closed_status!r}")
+
+    for path, start in ((closed_path, closed_start), (active_path, active_start)):
+        if start is None or start < CALENDAR_RULE_START:
+            continue
+        if start.weekday() != 0:
+            results.error(f"{path.name}: observation window must begin on Monday")
+        elif path.stem != week_label(start):
+            results.error(f"{path.name}: {start} must use internal label {week_label(start)}")
 
     if closed_start and closed_end:
         if closed_end - closed_start != timedelta(days=6):

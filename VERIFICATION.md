@@ -130,6 +130,14 @@ This validator is also read-only. It does not infer missing sessions, rewrite so
 
 ---
 
+## Pull Request History Check
+
+The existing `validate` job compares the PR's proposed merge commit with its exact base commit. Prior committed bytes must remain an exact prefix of the Daily Biomarkers, canonical sleep, training blocks, context events, and private-source manifest CSVs. Missing or empty files fail rather than becoming a new baseline. This is a PR check, not a defense against anyone authorized to bypass branch protections, and it does not establish scientific validity.
+
+For a local rehearsal after committing the proposed change, run `python tools/validate_append_only.py BASE_SHA CANDIDATE_SHA` with both full commit IDs. Routine rollovers have no bypass. A true historical correction must be separately reviewed and authorized with a dated provenance note, the exact old and new fields, and a narrowly scoped review of how to allow only that correction. Do not disable the check or reset the baseline to land a routine update. The frozen release is not rewritten.
+
+---
+
 ## Level 4 — Latest Weekly Rollover Validation
 
 The latest weekly rollover validator is:
@@ -1505,7 +1513,7 @@ python tools/validate_august_snapshot.py
 python tools/validate_coherence.py
 ```
 
-The workflow is intentionally narrow. It does not edit files, commit corrections, publish releases, or replace human semantic review.
+The workflow also runs the regression tests and, on pull requests, the [history check](#pull-request-history-check). It does not edit files, commit corrections, publish releases, or replace human semantic review.
 
 Local execution remains available for audits, ZIP verification, and debugging.
 
