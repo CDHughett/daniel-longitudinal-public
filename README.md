@@ -18,6 +18,12 @@ The aim is not to prove a universal intervention. It is to preserve an inspectab
 
 ---
 
+## One visit, two predictions
+
+Before the November 16, 2026 tests, I recorded two predictions. The DEXA scan met both cutoffs: **33.5 lb fat mass** and **184 lb lean mass**. The walking VO₂max test missed its cutoff: **49 mL/kg/min**, against a target of at least **52**. Both results stay in the record.
+
+[Read the original predictions](./methodology/open_prediction_evaluation_plan_047_050.md) · [See the results and how they were scored](./snapshots/2026-11/physical-source-adjudication.md)
+
 ## Start here
 
 Choose the entry point that matches what you want to do. These are alternatives, not a required reading sequence.
