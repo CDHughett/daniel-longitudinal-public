@@ -7,6 +7,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
+import source_recoveries as recovery
 import validate_append_only as append_only
 import validate_coherence as coherence
 from validate_repository_core import Report, Validator
@@ -29,6 +30,9 @@ class AppendOnlyTests(unittest.TestCase):
             path = self.root / rel
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(self.original)
+        self.pre_ledger = self.commit()
+        self.ledger = self.root / recovery.RECOVERIES
+        self.ledger.write_bytes(recovery.HEADER_BYTES)
         self.base = self.commit()
 
     def git(self, *args):
@@ -75,6 +79,66 @@ class AppendOnlyTests(unittest.TestCase):
         self.assertTrue(append_only.validate(self.root, "main", candidate))
         self.assertTrue(append_only.validate(self.root, "0" * 40, candidate))
         self.assertTrue(append_only.validate(self.root, candidate, self.base))
+
+
+    def test_ledger_introduction_and_append_succeed(self):
+        self.assertEqual([], append_only.validate(self.root, self.pre_ledger, self.base))
+        self.ledger.write_bytes(recovery.HEADER_BYTES + b"synthetic append fixture\n")
+        first_addendum = self.commit()
+        self.assertEqual([], append_only.validate(self.root, self.base, first_addendum))
+        self.ledger.write_bytes(recovery.HEADER_BYTES + b"changed fixture\n")
+        self.assertTrue(append_only.validate(self.root, first_addendum, self.commit()))
+
+    def test_ledger_missing_or_bootstrap_with_wrong_header_fails(self):
+        self.ledger.unlink()
+        self.assertTrue(append_only.validate(self.root, self.base, self.commit()))
+        self.ledger.write_bytes(b"invalid header\n")
+        self.assertTrue(append_only.validate(self.root, self.pre_ledger, self.commit()))
+
+
+class SourceRecoveryTests(unittest.TestCase):
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.root = Path(directory.name)
+        self.ledger = self.root / recovery.RECOVERIES
+        self.ledger.parent.mkdir(parents=True)
+        (self.root / recovery.MANIFEST).write_text(
+            "source_version,coverage_start,coverage_end,size_bytes,sha256,hash_status\n"
+            "v1.1,2026-02-16,2026-02-22,,,not_available_for_hash_registration\n"
+            "v1.2,2026-02-23,2026-03-01,123," + "a" * 64 + ",registered\n",
+            encoding="utf-8",
+        )
+        self.valid = "v1.1,2026-02-16,2026-02-22,2026-12-21,123," + "b" * 64 + ",retained_archive_chain\n"
+        self.write_records("")
+
+    def write_records(self, *records):
+        self.ledger.write_bytes(recovery.HEADER_BYTES + "".join(records).encode("ascii"))
+
+    def test_header_only_and_valid_later_registration(self):
+        self.assertEqual([], recovery.validate(self.root))
+        self.write_records(self.valid)
+        self.assertEqual([], recovery.validate(self.root))
+
+    def test_known_fingerprint_cannot_be_overridden(self):
+        self.write_records(self.valid.replace(
+            "v1.1,2026-02-16,2026-02-22", "v1.2,2026-02-23,2026-03-01"
+        ))
+        self.assertTrue(any("not an unregistered blank" in s for s in recovery.validate(self.root)))
+
+    def test_rejects_duplicate_missing_version_and_changed_dates(self):
+        self.write_records(self.valid, self.valid, self.valid.replace("v1.1", "v1.999"),
+                           self.valid.replace("2026-02-16", "2026-02-15"))
+        errors = recovery.validate(self.root)
+        for message in ("duplicate recovered", "exactly one original", "coverage must match"):
+            self.assertTrue(any(message in error for error in errors), errors)
+
+    def test_rejects_bad_hash_size_date_and_evidence(self):
+        self.write_records(self.valid.replace("2026-12-21,123,", "2026-02-01,0,")
+                           .replace("b" * 64, "bad").replace("retained_archive_chain", "same_filename"))
+        errors = recovery.validate(self.root)
+        for message in ("cannot precede", "positive integer", "expected lowercase", "invalid verification"):
+            self.assertTrue(any(message in error for error in errors), errors)
 
 
 class WeekIndexTests(unittest.TestCase):

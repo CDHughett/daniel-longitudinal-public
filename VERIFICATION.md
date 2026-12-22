@@ -132,7 +132,7 @@ This validator is also read-only. It does not infer missing sessions, rewrite so
 
 ## Pull Request History Check
 
-The existing `validate` job compares the PR's proposed merge commit with its exact base commit. Prior committed bytes must remain an exact prefix of the Daily Biomarkers, canonical sleep, training blocks, context events, and private-source manifest CSVs. Missing or empty files fail rather than becoming a new baseline. This is a PR check, not a defense against anyone authorized to bypass branch protections, and it does not establish scientific validity.
+The existing `validate` job compares the PR's proposed merge commit with its exact base commit. Prior committed bytes must remain an exact prefix of the Daily Biomarkers, canonical sleep, training blocks, context events, private-source manifest, and recovered-source addendum CSVs. Missing or empty files fail rather than becoming a new baseline. Later recovered originals are handled through the [provenance addendum](data/source_provenance/README.md#later-recovery-addendum), not by replacing a historical manifest row. This is a PR check, not a defense against anyone authorized to bypass branch protections, and it does not establish scientific validity.
 
 For a local rehearsal after committing the proposed change, run `python tools/validate_append_only.py BASE_SHA CANDIDATE_SHA` with both full commit IDs. Routine rollovers have no bypass. A true historical correction must be separately reviewed and authorized with a dated provenance note, the exact old and new fields, and a narrowly scoped review of how to allow only that correction. Do not disable the check or reset the baseline to land a routine update. The frozen release is not rewritten.
 

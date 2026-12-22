@@ -80,7 +80,16 @@ and leaves the digest blank.
 
 This is deliberate missingness, not a failed checksum.
 
-If the exact historical private file becomes available later, a hash may be added through a traceable manifest update without changing the public biological values.
+## Later Recovery Addendum
+
+If the original file is recovered later, append a row to the [recovery ledger](./daniel_dataset_source_recoveries.csv) rather than filling a blank cell in the historical manifest. The original row records what was known at registration; the addendum records what was verified later. The ledger starts with a header only. Its existence is not evidence that any previously missing original was recovered.
+
+1. Confirm the candidate is the exact original source for the specified manifest version and dates. A matching name, matching cell values, or a later package with the same content is insufficient. If identity cannot be established, leave it unresolved.
+2. Preserve the exact bytes and supporting evidence privately. Record the original `source_version`, `coverage_start`, and `coverage_end`; the actual `registered_on` date in ISO format; the positive `size_bytes`; and the lowercase `sha256` of those retained bytes. Do not backdate the registration.
+3. Set `verification_basis` to `retained_archive_chain` when a preserved archival or backup trail identifies the original bytes, or `contemporaneous_identity_record` when a contemporaneous fingerprint or equivalent byte-level identity record confirms them.
+4. Submit a separate provenance PR with a non-sensitive explanation of the evidence. Do not include the original file, a private filesystem path or URL, account identifiers, or private source text. The review verifies the asserted source identity; format checks alone cannot do so.
+
+Join the ledger to the original manifest by `source_version`. A valid addendum supplies later file identity only for an original unregistered entry. It does not replace any registered fingerprint, alter any observation or scoring decision, or modify the frozen release. The original manifest and ledger are both append-only in routine PRs. A mistaken or disputed addendum requires a separately governed, visible resolution; do not silently edit or append a competing fingerprint.
 
 ---
 

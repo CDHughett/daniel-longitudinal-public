@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Compare committed bytes of the five append-only study CSVs across two commits."""
+"""Compare committed bytes of governed append-only CSVs across two commits."""
 
 import argparse
 import re
 import subprocess
 from pathlib import Path
+
+from source_recoveries import HEADER_BYTES, RECOVERIES
 
 PATHS = (
     "data/daily_biomarkers_v1.csv",
@@ -46,9 +48,14 @@ def validate(root: Path, base: str, candidate: str) -> list[str]:
         return ["candidate does not descend from the supplied base commit"]
 
     errors = []
-    for path in PATHS:
+    for path in (*PATHS, RECOVERIES):
         try:
-            previous = protected_bytes(root, base, path)
+            # Only the new ledger can be absent before it was introduced.
+            # It still requires the canonical header and full schema validation.
+            if path == RECOVERIES and not git(root, "ls-tree", base, "--", path):
+                previous = HEADER_BYTES
+            else:
+                previous = protected_bytes(root, base, path)
             current = protected_bytes(root, candidate, path)
             if not current.startswith(previous):
                 errors.append(f"{path}: existing bytes changed, were reordered, or were removed")
@@ -69,7 +76,7 @@ def main() -> int:
         for error in errors:
             print(f"FAIL: {error}")
         return 1
-    print(f"PASS: append-only history preserved in all {len(PATHS)} governed CSVs")
+    print(f"PASS: append-only history preserved in all {len(PATHS) + 1} governed CSVs")
     return 0
 
 

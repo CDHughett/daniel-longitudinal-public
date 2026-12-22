@@ -37,6 +37,7 @@ The extension checks:
 - related-week syntax
 - related model-error existence
 - cross-file date relationships
+- recovery-ledger format, uniqueness, and linkage to an original unregistered manifest record
 
 ## Latest weekly rollover validator
 
@@ -100,6 +101,6 @@ A pass means the implemented mechanical/semantic/coherence checks passed. It doe
 
 `.github/workflows/validate.yml` runs all five validators on pushes to `main`, on pull requests, and by manual workflow dispatch.
 
-Pull requests also compare the proposed merge's committed bytes to the exact base commit for the four structured CSVs and private-source manifest using `tools/validate_append_only.py`. New rows can append; changing, deleting, or reordering existing bytes fails. The check does not replace schema validation or certify new observations. See [the verification guide](../VERIFICATION.md#pull-request-history-check) for correction handling.
+Pull requests also compare the proposed merge's committed bytes to the exact base commit for the four structured CSVs, private-source manifest, and recovery ledger using `tools/validate_append_only.py`. New rows can append; changing, deleting, or reordering existing bytes fails. The check does not replace schema validation or certify new observations. See [the verification guide](../VERIFICATION.md#pull-request-history-check) for correction handling.
 
 The workflow is read-only. Run the regression tests locally with `python -m unittest discover -s tools -p 'test_*.py'`.

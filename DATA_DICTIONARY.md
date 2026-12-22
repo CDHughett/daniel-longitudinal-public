@@ -237,7 +237,7 @@ Fields include:
 - block type
 - source-preserving duration expression
 - intensity
-- heart-rate range
+- source-transcribed heart-rate range in bpm (`hr_range_bpm`), which may be a prescription rather than a measurement
 - distance
 - compact load summary
 - RPE
@@ -247,6 +247,8 @@ Fields include:
 - context tags
 - protocol status
 - source reference
+
+Only treat `hr_range_bpm` as measured exercise heart rate when the controlling source explicitly establishes that. For [W50](./reports/2026-W50.md#source-reconciliation-and-closeout-decision) the archived ranges are prescribed. See the [schema rule](./schemas/machine-readable-layer-v1.md#prescribed-and-measured-training-heart-rate).
 
 ## `duration_min` Compatibility Rule
 
@@ -332,7 +334,7 @@ Legacy `wb:v...` and `pdf:v...` aliases remain visible in Git history as provena
 
 File-level private-source SHA-256 values, where exact retained files were available, are recorded in:
 
-[`data/source_provenance/daniel_dataset_private_manifest.csv`](./data/source_provenance/daniel_dataset_private_manifest.csv)
+[`data/source_provenance/daniel_dataset_private_manifest.csv`](./data/source_provenance/daniel_dataset_private_manifest.csv). File identities established later are recorded in the separate [source recovery addendum](./data/source_provenance/README.md#later-recovery-addendum); the original manifest stays as recorded.
 
 ---
 

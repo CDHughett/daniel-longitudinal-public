@@ -242,7 +242,7 @@ Current row count and endpoint are maintained in [`../data/DATA_COVERAGE.md`](..
 | `block_type` | category | contextual / classified | closed vocabulary |
 | `duration_min` | duration expression | measurement / source-transcribed | v1 compatibility rule below |
 | `intensity` | source text or blank | measurement / source-transcribed | source-preserving |
-| `hr_range_bpm` | source text or blank | measurement / source-transcribed | may be range/expression |
+| `hr_range_bpm` | source text or blank | source-transcribed; prescription or observation depends on provenance | Range/expression in bpm. Do not treat as measured unless the controlling source explicitly establishes it. |
 | `distance_mi` | number or blank | measurement / source-transcribed | miles |
 | `load_summary` | source text or blank | measurement / source-transcribed | compact movement/load expression |
 | `rpe` | scalar/range text or blank | subjective/source-transcribed | source-preserving |
@@ -252,6 +252,12 @@ Current row count and endpoint are maintained in [`../data/DATA_COVERAGE.md`](..
 | `context_tags` | semicolon list or blank | contextual / classified | extensible `snake_case` |
 | `protocol_status` | category | contextual / classified | extensible governed vocabulary |
 | `source_ref` | text | provenance | required; canonical private-source form |
+
+## Prescribed and Measured Training Heart Rate
+
+A number or range in this column is not enough to identify measured exercise heart rate. For example, the [W50 closeout](../reports/2026-W50.md#source-reconciliation-and-closeout-decision) identifies its ranges as workbook prescriptions, not verified per-session telemetry. If the controlling source does not establish measured heart rate, do not use this field to calculate achieved time in zone, session heart-rate response, or other observed exercise metrics. Blank means no value was recorded in this field, not zero.
+
+This clarification does not rename the v1 field, change its values, or reclassify historical rows in bulk.
 
 ## `duration_min` — v1 Compatibility Semantics
 
