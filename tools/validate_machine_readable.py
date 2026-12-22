@@ -12,6 +12,8 @@ from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
 
+import source_recoveries
+
 DAILY_PATH = Path("data/daily_biomarkers_v1.csv")
 TRAINING_PATH = Path("data/training_blocks_v1.csv")
 EVENTS_PATH = Path("data/context_events_v1.csv")
@@ -351,6 +353,9 @@ def validate(root: Path) -> Results:
         "rows": len(events),
         "unique_event_ids": len({row.get("event_id", "") for row in events}),
     }
+
+    for error in source_recoveries.validate(root):
+        results.error(error)
 
     results.metrics["model_error_ids_available"] = len(known_model_ids)
     results.metrics["overall"] = "PASS" if not results.errors else "FAIL"

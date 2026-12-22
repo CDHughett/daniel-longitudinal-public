@@ -106,6 +106,7 @@ Quality notes: [`data/DATA_QUALITY_NOTES.md`](./data/DATA_QUALITY_NOTES.md)
 
 - [`data/source_provenance/README.md`](./data/source_provenance/README.md)
 - [`data/source_provenance/daniel_dataset_private_manifest.csv`](./data/source_provenance/daniel_dataset_private_manifest.csv)
+- [Later source recovery ledger](./data/source_provenance/daniel_dataset_source_recoveries.csv) and its [registration rules](./data/source_provenance/README.md#later-recovery-addendum)
 
 The manifest records exact-file SHA-256 only when the retained private source was actually available for hashing.
 
