@@ -83,7 +83,7 @@ Success is:
 - Thousands of logged sessions
 - Multiple completed training eras
 - Repeated biomarker cycles
-- Clear causal inferences
+- Clearer evidence about what changed, what held, and what remains unexplained
 - Protocols that survived boredom
 - Mistakes preserved instead of erased
 - A dataset that can be audited
