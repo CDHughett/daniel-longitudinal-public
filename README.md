@@ -33,6 +33,7 @@ Choose the entry point that matches what you want to do. These are alternatives,
 | Understand the project in about five minutes | [`docs/START_HERE.md`](./docs/START_HERE.md) |
 | See what the archive currently says | [`LATEST.md`](./LATEST.md) |
 | Inspect the public structured evidence | [`data/DATA_COVERAGE.md`](./data/DATA_COVERAGE.md) |
+| Reproduce a result from the frozen release | [Run the overnight HRV baseline](./docs/methodology/replay-overnight-hrv-v1.1.0.md) |
 | Audit claims against evidence and provenance | [`docs/OBSERVER_QUICKSTART.md`](./docs/OBSERVER_QUICKSTART.md) |
 | Browse the complete repository map | [`INDEX.md`](./INDEX.md) |
 
