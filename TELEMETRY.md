@@ -65,3 +65,5 @@ The [initial Batch 5 follow-up](./docs/methodology/2026-12-07-resource-allocatio
 The [December 10 early checkpoint and W49 follow-up](docs/methodology/2026-12-14-resource-allocation-pivot-w49-checkpoint.md) report bounded wake observations through the W49 closeout. The separate [December 6–12 device intake](docs/methodology/2026-12-14-first-full-post-transition-device-week.md) records a 6h 03m/day headline, lower than the mixed week, while YouTube was higher. The follow-up X captures show 43 minutes, 39 opens and zero device-reported notifications. No recovered-time estimate or causal effect is assigned.
 
 The Dec 13–19 phone window is separate from the Dec 14–20 W50 structured study period. This rollover adds no device evidence or recovered-time estimate; the December 31 review remains separate.
+
+The Dec 20–26 phone interval is separate from the Dec 21–27 W51 structured study period. No new device evidence, recovered-time estimate or causal effect is assigned; the December 31 review remains separate.
