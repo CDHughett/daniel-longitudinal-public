@@ -32,16 +32,16 @@ Active phase:
 Phase 2 — Load Integration
 
 Weekly operating posture:
-Running development with the strength reference held
+Conditional running duration development with the strength reference held
 
 Broader Phase 2 substate:
 Consolidation / lock-in observation
 
 Active weekly window:
-2026-W51
+2026-W52
 
 Most recent closed window:
-2026-W50
+2026-W51
 
 Open model-error records:
 047, 048 (prospectively locked November molecular forecasts; unscored)
@@ -140,8 +140,8 @@ November's four physical measurement files are archived under [`snapshots/2026-1
 # Reports
 
 - [`reports/README.md`](./reports/README.md) — report lifecycle
-- [`reports/2026-W51.md`](./reports/2026-W51.md) — current active report / Running development with the strength reference held
-- [`reports/2026-W50.md`](./reports/2026-W50.md) — most recent closed report / second week completed with preserved execution and lower average recovery measures
+- [`reports/2026-W52.md`](./reports/2026-W52.md) — current active report / Conditional running duration development with the strength reference held
+- [`reports/2026-W51.md`](./reports/2026-W51.md) — most recent closed report / running reference week completed with varied recovery
 - [`reports/2026-W48.md`](./reports/2026-W48.md) — earlier closed report / preparatory-load reproducibility with variable recovery and emerging unilateral control
 - [`reports/2026-W47.md`](./reports/2026-W47.md) — earlier preserved functional economy under structured concurrent expansion
 - [`reports/2026-W46.md`](./reports/2026-W46.md) — preceding closed report / controlled re-entry with selective expansion

@@ -13,6 +13,12 @@ Biological interpretation belongs in `/reports`. This file records release-level
 
 ## [Unreleased]
 
+### December 28 W51 closeout / W52 rollover
+
+- Registered the exact retained private v1.45 workbook, appended seven daily and seven canonical sleep rows, thirteen completed sessions, one bounded context event and one private-source registration. Historical CSV prefixes are unchanged. Coverage through Dec 27: 322 daily and sleep rows each, 526 completed sessions and 67 context events.
+- [Closed W51](reports/2026-W51.md) at 695 formal minutes, including 15 running minutes counted inside B1; excluded the separate nap, scheduled LI rest and supplemental hip isolation holds from their respective formal totals. [Opened W52](reports/2026-W52.md) for Dec 28–Jan 3 without outcomes; the internal 2027-W01 begins Jan 4. [Source and rollover audit](docs/audits/2026-12-28-w51-w52-post-weekly-rollover-audit.md).
+- Private workbook, full narrative and raw phone material stay unpublished. No phase declaration, prediction, frozen artifact or release/DOI change.
+
 ### December 21 W50 closeout / W51 rollover
 
 - Registered the exact retained private v1.44 workbook. Appended seven daily and canonical sleep rows each, thirteen completed sessions and one bounded context event. The original historical CSV bytes are preserved. Live coverage through Dec 20: 315 daily and sleep rows each, 513 completed sessions, 66 context events.

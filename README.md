@@ -43,17 +43,17 @@ Specialized material such as model-error records, source provenance, testing art
 
 # Current archive state
 
-**Plain-language summary:** W50 completed the second strength and structural expansion week: seven B1 sessions (400 minutes, including 15 running minutes), six LI sessions (305 minutes), and one scheduled LI rest. Familiar execution and reported movement control remained available, but average overnight sleep and both HRV series were lower. W51 observes the current running dose before any conditional duration development. Formal Phase 2D remains undeclared.
+**Plain-language summary:** W51 completed the running reference week: seven B1 sessions (400 minutes, including 15 running minutes), six LI sessions (295 minutes), and one scheduled LI rest. Reported execution and movement control remained available; average overnight HRV and sleep increased relative to W50, without uniformly favorable wake measures. W52 considers conditional duration development around familiar strength work. Formal Phase 2D remains undeclared.
 
 The formal archive labels below preserve the precise phase/state vocabulary used by reports and validators.
 
 | Domain | Current state |
 |---|---|
 | Phase | **Phase 2 — Load Integration** |
-| Weekly operating posture | **Running development with the strength reference held** |
+| Weekly operating posture | **Conditional running duration development with the strength reference held** |
 | Broader Phase 2 substate | **Consolidation / lock-in observation** |
-| Active weekly window | **2026-W51** |
-| Most recent closed window | **2026-W50** |
+| Active weekly window | **2026-W52** |
+| Most recent closed window | **2026-W51** |
 | Installed training architecture | **B1 + Load Integration** |
 | Open model-error records | **047, 048**; 041–046, 049 and 050 closed |
 | Record 043 | **closed / not supported — `overall_improvement_not_met` / over** |
@@ -64,13 +64,13 @@ Current-state anchors retained for repository validation:
 
 ```text
 Active weekly window:
-2026-W51
+2026-W52
 
 Most recent closed window:
-2026-W50
+2026-W51
 ```
 
-W51 uses the established walking anchor, standardized five-minute runs and familiar strength work as references. Log actual running dose, strength departures and local and overnight recovery separately. The device-week intake is independent. Read the [closed W50 report](./reports/2026-W50.md) or the [outcome-free W51 report](./reports/2026-W51.md).
+W52 observes conditional duration development around the established walking anchor and familiar strength work. Log actual running dose, strength departures and local and overnight response separately. The device-week intake is independent. Read the [closed W51 report](./reports/2026-W51.md) or the [outcome-free W52 report](./reports/2026-W52.md).
 
 Term definitions: [`docs/CONCEPTS.md`](./docs/CONCEPTS.md)  
 Authoritative current detail: [`LATEST.md`](./LATEST.md)
@@ -80,14 +80,14 @@ Authoritative current detail: [`LATEST.md`](./LATEST.md)
 
 # Machine-readable core
 
-Public daily biomarkers and canonical sleep cover 315 continuous records each through December 20, 2026. Training comprises 513 completed sessions; Dec 18 LI rest is excluded. The context index contains 66 bounded events. The retained private v1.44 workbook is checksum-registered without publication. The November physical-source decisions remain separate.
+Public daily biomarkers and canonical sleep cover 322 continuous records each through December 27, 2026. Training comprises 526 completed sessions; Dec 25 LI rest is excluded. The context index contains 67 bounded events. The retained private v1.45 workbook is checksum-registered without publication. The November physical-source decisions remain separate.
 
 | Dataset | Unit | Coverage |
 |---|---|---|
-| [`data/daily_biomarkers_v1.csv`](./data/daily_biomarkers_v1.csv) | one row per represented day | 315 continuous rows through 2026-12-20 |
-| [`data/sleep_longitudinal_v1.csv`](./data/sleep_longitudinal_v1.csv) | one governed wake-date row | 315 continuous rows through 2026-12-20 |
-| [`data/training_blocks_v1.csv`](./data/training_blocks_v1.csv) | one row per completed session/block | 513 rows through 2026-12-20 |
-| [`data/context_events_v1.csv`](./data/context_events_v1.csv) | one bounded context event | 66 rows through 2026-12-20 |
+| [`data/daily_biomarkers_v1.csv`](./data/daily_biomarkers_v1.csv) | one row per represented day | 322 continuous rows through 2026-12-27 |
+| [`data/sleep_longitudinal_v1.csv`](./data/sleep_longitudinal_v1.csv) | one governed wake-date row | 322 continuous rows through 2026-12-27 |
+| [`data/training_blocks_v1.csv`](./data/training_blocks_v1.csv) | one row per completed session/block | 526 rows through 2026-12-27 |
+| [`data/context_events_v1.csv`](./data/context_events_v1.csv) | one bounded context event | 67 rows through 2026-12-27 |
 
 Training is session-indexed: a represented day with zero completed training sessions does not require a synthetic training row.
 

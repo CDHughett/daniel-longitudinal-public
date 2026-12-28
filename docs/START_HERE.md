@@ -75,7 +75,7 @@ broader operating substate
 Consolidation / lock-in observation
         ↓
 weekly operating posture
-Running development with the strength reference held
+Conditional running duration development with the strength reference held
         ↓
 session-level observations
 actual familiar B1/LI, separable post-B1 running, next-day recovery and lumbar response
@@ -88,7 +88,7 @@ In plain language:
 - the **weekly operating posture** is the narrower question being watched right now
 - **session-level observations** describe what happened in particular sessions or contexts
 
-Evidence at a lower level does not automatically promote the level above it. [W50](../reports/2026-W50.md) completed the second expansion week with retained immediate execution and less favorable average recovery. [Active W51](../reports/2026-W51.md) observes the current running reference around familiar strength work without presuming progression or a phase change.
+Evidence at a lower level does not automatically promote the level above it. [W51](../reports/2026-W51.md) completed the running reference week with retained immediate execution and varied individual recovery. [Active W52](../reports/2026-W52.md) observes conditional duration development around familiar strength work without presuming progression or a phase change.
 
 Recurring terms are defined in [`docs/CONCEPTS.md`](./CONCEPTS.md).
 
