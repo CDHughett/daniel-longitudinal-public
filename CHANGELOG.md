@@ -13,6 +13,11 @@ Biological interpretation belongs in `/reports`. This file records release-level
 
 ## [Unreleased]
 
+### December 28 semantic validation and pre-merge artifact screen
+
+- Hardened the read-only validators: reject populated malformed/nonfinite numerics, require public source locators to resolve to the original manifest coverage and target, preserve explicitly unavailable/partial weekly metrics, and reject known private spreadsheet/workbook filenames before required PR validation passes. Added regression fixtures without altering source data.
+- Pinned the newcomer links to the October 19 original prediction-plan commit. [Post-rollover audit](docs/audits/2026-12-28-semantic-guardrails-audit.md) records the tested failure modes and residual limits. No source rows, prediction scores, phase status, historical artifacts, release or DOI change.
+
 ### December 28 W51 closeout / W52 rollover
 
 - Registered the exact retained private v1.45 workbook, appended seven daily and seven canonical sleep rows, thirteen completed sessions, one bounded context event and one private-source registration. Historical CSV prefixes are unchanged. Coverage through Dec 27: 322 daily and sleep rows each, 526 completed sessions and 67 context events.

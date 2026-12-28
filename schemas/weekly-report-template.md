@@ -195,9 +195,9 @@ Complete only from verified structured or source-supported values.
 
 The closed-week validator also checks the **Notes** column of three rows: `B1 sessions` must contain `<B1 minutes> formal minutes / <B1 miles to 2 decimal places> miles`; `Load Integration sessions` must contain `<LI minutes> formal minutes`; and `Total formal training` must contain `<number of completed sessions> completed sessions`. Use the exact source-derived numbers rather than treating these as planned-session targets. A component of an existing B1 session (such as supplemental running) must not be counted again as a new session or extra minutes.
 
-Use `NA` when a metric is unavailable or not comparable.
+Use `NA` when a required mean has zero observed values. Otherwise compute the mean from the available observations; for partial coverage, the Notes cell must state `N/7 observed` (for example, `5/7 observed`). Do not count a blank as zero or as an observed day. For B1 distance, sum only observed distances and state `N/M observed` if some of M B1 sessions lack distance. If every B1 distance is unavailable but sessions exist, use `<B1 minutes> formal minutes / distance NA` in Notes; a true zero B1-session week may report zero formal minutes and 0.00 miles.
 
-Do not infer missing values.
+Do not infer missing values. A missing or non-scalar completed-session duration is a validation failure for the closeout, not a reason to report an invented total.
 
 ---
 

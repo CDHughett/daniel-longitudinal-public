@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import math
 import hashlib
 import json
 import re
@@ -24,6 +25,7 @@ import zipfile
 from collections import Counter
 from dataclasses import asdict, dataclass
 from datetime import date, timedelta
+from decimal import Decimal, InvalidOperation
 from pathlib import Path, PurePosixPath
 
 from weekly_report_index import next_report_name, weekly_reports
@@ -175,6 +177,7 @@ class Validator:
 
     def run(self) -> None:
         self.check_required_structure()
+        self.check_private_artifact_names()
         self.check_markdown()
         self.check_csv_files()
         self.check_checksum_manifests()
@@ -192,6 +195,26 @@ class Validator:
             ).as_posix()
         except ValueError:
             return str(path)
+
+    def check_private_artifact_names(self) -> None:
+        """Screen for known private workbook filenames and spreadsheet extensions.
+
+        This is a narrow filename-based safeguard, not content sanitization.
+        Run before public branch upload as well as in required PR validation.
+        """
+        check = "private artifact filename screen"
+        extensions = {".xlsx", ".xlsm", ".xls", ".ods"}
+        prohibited = []
+        for path in self.root.rglob("*"):
+            if not path.is_file() or ".git" in path.relative_to(self.root).parts:
+                continue
+            if path.suffix.lower() in extensions or path.name.startswith("Daniel_Dataset"):
+                prohibited.append(self.relative(path))
+        if prohibited:
+            for item in sorted(prohibited):
+                self.report.error(check, f"Prohibited spreadsheet/private-workbook filename: {item}")
+        else:
+            self.report.pass_(check, "No spreadsheet extensions or retained private-workbook filenames found")
 
     def check_required_structure(self) -> None:
         check = "repository structure"
@@ -662,6 +685,27 @@ class Validator:
             )
             for row in raw_rows
         ]
+
+        # Preserve genuine blanks and known discrepancies. A populated numeric
+        # field must still be a finite nonnegative value, and integer minutes
+        # and awakening counts must not be silently truncated by parse_int().
+        whole = {"total_sleep_min", "deep_sleep_min", "light_sleep_min",
+                 "rem_sleep_min", "awake_min", "awakenings_count"}
+        numeric = whole | {"sleep_efficiency_pct", "deep_pct", "rem_pct",
+                           "light_pct", "hrv_ms", "sleep_hr_avg_bpm"}
+        for line_number, row in enumerate(rows, start=2):
+            for field in sorted(numeric):
+                raw = row.get(field, "").strip()
+                if not raw:
+                    continue
+                try:
+                    number = Decimal(raw)
+                    if not number.is_finite() or not math.isfinite(float(number)) or number < 0:
+                        raise InvalidOperation
+                    if field in whole and number != number.to_integral_value():
+                        raise InvalidOperation
+                except InvalidOperation:
+                    self.report.error(check, f"Invalid populated numeric field at line {line_number}: {field}={raw!r}")
 
         date_field = find_column(
             header,
@@ -2188,8 +2232,11 @@ def parse_int(value: str) -> int | None:
         return None
 
     try:
-        return int(float(text))
-    except ValueError:
+        number = Decimal(text)
+        if not number.is_finite() or not math.isfinite(float(number)) or number < 0 or number != number.to_integral_value():
+            return None
+        return int(number)
+    except (InvalidOperation, ValueError, OverflowError):
         return None
 
 

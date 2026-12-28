@@ -16,10 +16,11 @@ from __future__ import annotations
 
 import argparse
 import csv
+import math
 import re
 import sys
 from datetime import date, timedelta
-from decimal import Decimal, ROUND_HALF_UP
+from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from pathlib import Path
 
 from weekly_report_index import CALENDAR_RULE_START, week_label, weekly_reports
@@ -71,11 +72,34 @@ def read_csv(root: Path, relative: Path, results: Results) -> list[dict[str, str
         return []
 
 
-def decimal_mean(rows: list[dict[str, str]], field: str) -> Decimal | None:
-    values = [Decimal(row[field]) for row in rows if row.get(field, "") != ""]
-    if not values:
-        return None
-    return sum(values) / Decimal(len(values))
+def observed_decimals(rows: list[dict[str, str]], field: str, results: Results) -> list[Decimal]:
+    """Reject malformed/nonfinite values while leaving genuine missingness blank."""
+    values = []
+    for row in rows:
+        raw = row.get(field, "")
+        if raw == "":
+            continue
+        try:
+            value = Decimal(raw)
+            if not value.is_finite() or not math.isfinite(float(value)) or value < 0:
+                raise InvalidOperation
+        except InvalidOperation:
+            results.error(f"{row.get('date', '?')}.{field}: expected finite nonnegative number or blank, got {raw!r}")
+            continue
+        values.append(value)
+    return values
+
+
+def check_derived_metric(
+    label: str, expected: str | None, notes: str, actual: str,
+    observed: int, possible: int, location: str, results: Results,
+) -> None:
+    """Use NA for zero observations; name the denominator for partial means."""
+    required = expected if expected is not None else "NA"
+    if actual != required:
+        results.error(f"{location}: {label} mismatch: report={actual!r}, derived={required!r}")
+    if 0 < observed < possible and f"{observed}/{possible} observed" not in notes:
+        results.error(f"{location}: {label} partial coverage must state '{observed}/{possible} observed' in Notes")
 
 
 def half_up(value: Decimal, digits: int = 1) -> Decimal:
@@ -218,17 +242,24 @@ def validate(root: Path) -> Results:
     if missing:
         results.error(f"{closed_path.name}: Structured Weekly Metrics missing rows: {missing!r}")
 
-    expected_values: dict[str, str | None] = {
-        "Morning bodyweight": fmt_one(decimal_mean(daily_week, "morning_weight_lb"), "lb"),
-        "Daily biomarker HRV": fmt_one(decimal_mean(daily_week, "daily_hrv_ms"), "ms"),
-        "Resting heart rate": fmt_one(decimal_mean(daily_week, "resting_hr_bpm"), "bpm"),
-        "Daily average heart rate": fmt_one(decimal_mean(daily_week, "daily_avg_hr_bpm"), "bpm"),
-        "Sleep HRV": fmt_one(decimal_mean(sleep_week, "hrv_ms"), "ms"),
-        "Sleep average heart rate": fmt_one(decimal_mean(sleep_week, "sleep_hr_avg_bpm"), "bpm"),
-        "Total sleep": fmt_minutes(decimal_mean(sleep_week, "total_sleep_min")),
-        "Deep sleep": fmt_minutes(decimal_mean(sleep_week, "deep_sleep_min")),
-        "REM sleep": fmt_minutes(decimal_mean(sleep_week, "rem_sleep_min")),
+    weekly_fields = {
+        "Morning bodyweight": (daily_week, "morning_weight_lb", "lb"),
+        "Daily biomarker HRV": (daily_week, "daily_hrv_ms", "ms"),
+        "Resting heart rate": (daily_week, "resting_hr_bpm", "bpm"),
+        "Daily average heart rate": (daily_week, "daily_avg_hr_bpm", "bpm"),
+        "Sleep HRV": (sleep_week, "hrv_ms", "ms"),
+        "Sleep average heart rate": (sleep_week, "sleep_hr_avg_bpm", "bpm"),
+        "Total sleep": (sleep_week, "total_sleep_min", None),
+        "Deep sleep": (sleep_week, "deep_sleep_min", None),
+        "REM sleep": (sleep_week, "rem_sleep_min", None),
     }
+    expected_values: dict[str, str | None] = {}
+    coverage: dict[str, int] = {}
+    for label, (rows, field, suffix) in weekly_fields.items():
+        values = observed_decimals(rows, field, results)
+        coverage[label] = len(values)
+        average = sum(values) / Decimal(len(values)) if values else None
+        expected_values[label] = fmt_minutes(average) if suffix is None else fmt_one(average, suffix)
 
     b1 = [row for row in training_week if row.get("block_type") == "b1"]
     li = [row for row in training_week if row.get("block_type") == "load_integration"]
@@ -236,47 +267,41 @@ def validate(root: Path) -> Results:
     expected_values["B1 sessions"] = str(len(b1))
     expected_values["Load Integration sessions"] = str(len(li))
 
-    scalar_durations: list[Decimal] = []
-    non_scalar: list[str] = []
-    for row in training_week:
-        raw = row.get("duration_min", "")
-        try:
-            scalar_durations.append(Decimal(raw))
-        except Exception:
-            non_scalar.append(f"{row.get('session_id', '?')}={raw!r}")
-    if non_scalar:
-        results.error(
-            "latest closed week contains non-scalar duration expressions; weekly arithmetic "
-            f"cannot be reproduced automatically: {non_scalar!r}"
-        )
-        total_training = None
+    scalar_durations = observed_decimals(training_week, "duration_min", results)
+    duration_complete = len(scalar_durations) == len(training_week)
+    if not duration_complete:
+        results.error("latest closed week contains missing or non-scalar duration expressions; "
+                      "weekly arithmetic cannot be reproduced automatically")
     else:
         total_training = sum(scalar_durations, Decimal("0"))
         expected_values["Total formal training"] = f"{half_up(total_training, 0):.0f} min"
 
     for label, expected in expected_values.items():
-        if expected is None or label not in metrics:
+        if label not in metrics:
             continue
-        actual = metrics[label][0]
-        if actual != expected:
-            results.error(
-                f"{closed_path.name}: {label} mismatch: report={actual!r}, derived={expected!r}"
-            )
+        actual, _, notes = metrics[label]
+        possible = 7 if label in weekly_fields else 0
+        check_derived_metric(label, expected, notes, actual, coverage.get(label, 0),
+                             possible, closed_path.name, results)
 
-    if "B1 sessions" in metrics:
+    if "B1 sessions" in metrics and duration_complete:
         b1_minutes = sum((Decimal(row["duration_min"]) for row in b1), Decimal("0"))
-        b1_miles = sum(
-            (Decimal(row["distance_mi"]) for row in b1 if row.get("distance_mi", "")),
-            Decimal("0"),
-        )
+        distances = observed_decimals(b1, "distance_mi", results)
         notes = metrics["B1 sessions"][2]
-        expected_note = f"{half_up(b1_minutes, 0):.0f} formal minutes / {half_up(b1_miles, 2):.2f} miles"
+        if b1 and not distances:
+            expected_note = f"{half_up(b1_minutes, 0):.0f} formal minutes / distance NA"
+        else:
+            b1_miles = sum(distances, Decimal("0"))
+            expected_note = f"{half_up(b1_minutes, 0):.0f} formal minutes / {half_up(b1_miles, 2):.2f} miles"
         if expected_note not in notes:
             results.error(
                 f"{closed_path.name}: B1 notes mismatch: expected substring {expected_note!r}"
             )
+        if 0 < len(distances) < len(b1) and f"{len(distances)}/{len(b1)} observed" not in notes:
+            results.error(f"{closed_path.name}: partial B1 distance must state "
+                          f"'{len(distances)}/{len(b1)} observed' in Notes")
 
-    if "Load Integration sessions" in metrics:
+    if "Load Integration sessions" in metrics and duration_complete:
         li_minutes = sum((Decimal(row["duration_min"]) for row in li), Decimal("0"))
         notes = metrics["Load Integration sessions"][2]
         expected_note = f"{half_up(li_minutes, 0):.0f} formal minutes"
@@ -332,7 +357,8 @@ def validate(root: Path) -> Results:
         "registered_sources_for_closed_window": [
             row.get("source_version") for row in matching_sources
         ],
-        "derived": {key: value for key, value in expected_values.items() if value is not None},
+        "derived": {key: value if value is not None else "NA" for key, value in expected_values.items()},
+        "observed_counts": coverage,
     }
     return results
 

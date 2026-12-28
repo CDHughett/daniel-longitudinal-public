@@ -56,12 +56,13 @@ Repository validation checks the archive as an integrated system.
 The local validator reviews:
 
 - required repository structure
+- spreadsheet-extension and retained-private-workbook filename screening, including required PR validation
 - Markdown links and anchors
 - fenced-code balance
 - CSV parsing and row widths
 - duplicate CSV headers
 - checksum manifests
-- canonical sleep continuity
+- canonical sleep continuity and populated finite, nonnegative numeric fields; minute/count fields must be whole numbers
 - governed sleep-data warnings
 - weekly-report continuity
 - exactly one active weekly report, with the latest report required to be active
@@ -75,7 +76,7 @@ The local validator reviews:
 - release-metadata alignment
 - RingConn source-export byte preservation
 
-The validator is read-only.
+The validator is read-only. Run the filename screen locally before creating a public branch: required PR checks can reject a merge, but a public branch may already expose its contents. Filename screening does not inspect arbitrary renamed documents or establish privacy clearance. The independently extracted unreleased package retains its separate artifact screen.
 
 It does not:
 
@@ -112,9 +113,9 @@ Current protected checks include:
 - unique daily dates
 - the protected 325-session historical training prefix through 2026-08-30
 - unique training `session_id` values across the live appendable dataset
-- canonical `private_workbook:` / `private_pdf:` `source_ref` syntax
+- canonical `private_workbook:` / `private_pdf:` `source_ref` syntax and resolution against one original private-source manifest version, matching kind, declared extraction target and source coverage; daily and training locators must match the observation date and sheet
 - date parsing and represented-interval bounds
-- numeric-field syntax
+- numeric-field syntax and finite, nonnegative populated values; legitimate blanks remain blank
 - controlled vocabularies
 - `snake_case` extensible vocabularies
 - v1 `duration_min` expression semantics
@@ -153,8 +154,8 @@ For that newest closed window, it checks:
 - standardized `Active` / `Closed` lifecycle state
 - contiguous seven-day observation windows
 - complete seven-row daily-biomarker and canonical-sleep coverage
-- the closed report's `Structured Weekly Metrics` arithmetic
-- B1 and Load Integration session counts, minutes, and B1 distance notes
+- the closed report's `Structured Weekly Metrics` arithmetic, with `NA` for zero observations and explicit observed counts when a seven-day metric has partial coverage
+- B1 and Load Integration session counts, minutes, and B1 distance notes; missing distances are not converted into zero miles
 - total completed-session count and formal training minutes
 - the absence of completed training rows beyond the latest closed-week endpoint
 - an exact registered private-source manifest entry covering the closed observation window
