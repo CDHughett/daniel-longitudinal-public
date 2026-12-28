@@ -34,7 +34,7 @@ A later data extension may advance the end date without changing the v1 field st
 
 Blank means unavailable, not collected, not represented in the source, or not transferable at the required confidence.
 
-Blank does not mean zero.
+Blank does not mean zero. Populated numeric fields must be finite and nonnegative; `NaN`, infinities and nonnumeric placeholder strings are not observations.
 
 Do not infer a missing value from neighboring dates merely to create completeness.
 
@@ -100,6 +100,8 @@ Where an exact retained private source file was available for hashing, file iden
 `data/source_provenance/daniel_dataset_private_manifest.csv`
 
 This keeps row location distinct from private file identity.
+
+Every canonical source locator must resolve to exactly one original manifest version, with the same source kind (legacy `private_pdf` maps to `private_pdf_snapshot`), target dataset declared in the manifest, and a locator date inside the source coverage. Daily Biomarkers and Training Blocks must also match the observation date and source sheet. Context events may cite an earlier baseline date inside the referenced source coverage. An unavailable historical fingerprint is not treated as an absent version, and this check does not make the private source independently inspectable.
 
 ---
 

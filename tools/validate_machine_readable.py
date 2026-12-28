@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import math
 import re
 import sys
 from collections import Counter
@@ -17,6 +18,10 @@ import source_recoveries
 DAILY_PATH = Path("data/daily_biomarkers_v1.csv")
 TRAINING_PATH = Path("data/training_blocks_v1.csv")
 EVENTS_PATH = Path("data/context_events_v1.csv")
+MANIFEST_PATH = Path(source_recoveries.MANIFEST)
+MANIFEST_HEADER = ["source_version", "source_kind", "coverage_start", "coverage_end",
+                   "retained_private_filename", "size_bytes", "sha256", "hash_status",
+                   "public_extraction_targets", "notes"]
 PROTECTED_TRAINING_PREFIX_END = date(2026, 8, 30)
 EXPECTED_PROTECTED_TRAINING_ROWS = 325
 MODEL_ERROR_PATHS = (
@@ -132,7 +137,10 @@ def read_csv(root: Path, relative: Path, expected_header: list[str], results: Re
 
 def parse_date(value: str, location: str, results: Results) -> date | None:
     try:
-        return date.fromisoformat(value)
+        parsed = date.fromisoformat(value)
+        if parsed.isoformat() != value:
+            raise ValueError("expected YYYY-MM-DD")
+        return parsed
     except ValueError:
         results.error(f"{location}: invalid ISO date {value!r}")
         return None
@@ -152,7 +160,9 @@ def validate_float(value: str, location: str, results: Results) -> None:
     except ValueError:
         results.error(f"{location}: expected numeric or blank, got {value!r}")
         return
-    if parsed < 0:
+    if not math.isfinite(parsed):
+        results.error(f"{location}: numeric value must be finite, got {value!r}")
+    elif parsed < 0:
         results.error(f"{location}: numeric value must be non-negative, got {value!r}")
 
 
@@ -177,24 +187,73 @@ def validate_tag_list(value: str, location: str, results: Results) -> None:
         validate_snake(tag, location, results, allow_blank=False)
 
 
-def validate_source_ref(value: str, location: str, results: Results) -> None:
+def manifest_index(rows: list[dict[str, str]], results: Results) -> dict[str, dict[str, str]]:
+    """A syntax-valid locator must refer to one declared original source."""
+    result: dict[str, dict[str, str]] = {}
+    for index, row in enumerate(rows, start=2):
+        loc = f"{MANIFEST_PATH}:{index}"
+        version = row.get("source_version", "")
+        if not re.fullmatch(r"v\d+\.\d+", version):
+            results.error(f"{loc}: invalid source version {version!r}")
+        if version in result:
+            results.error(f"{loc}: duplicate source version {version!r}")
+        result[version] = row
+        start = parse_date(row.get("coverage_start", ""), f"{loc}.coverage_start", results)
+        end = parse_date(row.get("coverage_end", ""), f"{loc}.coverage_end", results)
+        if start and end and end < start:
+            results.error(f"{loc}: reversed coverage interval")
+    return result
+
+
+def validate_source_ref(
+    value: str, location: str, results: Results, *,
+    manifest: dict[str, dict[str, str]], target: Path, row_date: str | None = None,
+) -> None:
     if not value:
         results.error(f"{location}: source_ref is required")
         return
     for ref in value.split(";"):
         if not CANONICAL_SOURCE_REF.fullmatch(ref):
             results.error(f"{location}: unsupported canonical source_ref syntax {ref!r}")
+            continue
+        kind, dataset, sheet, raw_date, *_ = ref.split(":", 4)
+        version = dataset.removeprefix("Daniel_Dataset_")
+        locator_date = parse_date(raw_date, location, results)
+        source = manifest.get(version)
+        if source is None:
+            results.error(f"{location}: source version {version!r} not in private-source manifest")
+            continue
+        # Legacy PDF sources may have no retained fingerprint; that is not a
+        # reason to reject their valid original registration.
+        expected_kind = "private_pdf_snapshot" if kind == "private_pdf" else "private_workbook"
+        if source.get("source_kind") != expected_kind:
+            results.error(f"{location}: source kind does not match manifest for {version}")
+        if target.name not in source.get("public_extraction_targets", "").split(";"):
+            results.error(f"{location}: extraction target {target.name!r} not declared for {version}")
+        if locator_date and not (
+            source.get("coverage_start", "") <= raw_date <= source.get("coverage_end", "")
+        ):
+            results.error(f"{location}: locator date {raw_date} outside manifest coverage for {version}")
+        # A context event may intentionally refer to a pre-event baseline.
+        # Daily and session locators instead identify the same dated observation.
+        if row_date is not None and raw_date != row_date:
+            results.error(f"{location}: locator date {raw_date} does not match row date {row_date}")
+        if target == DAILY_PATH and sheet != "Daily Biomarkers":
+            results.error(f"{location}: expected Daily Biomarkers source sheet")
+        elif target == TRAINING_PATH and sheet != "Training Blocks":
+            results.error(f"{location}: expected Training Blocks source sheet")
 
 
 def validate_duration(value: str, location: str, results: Results) -> None:
     if value == "":
         return
     if SCALAR_NUMERIC.fullmatch(value):
-        if float(value) < 0:
-            results.error(f"{location}: duration cannot be negative")
+        validate_float(value, location, results)
         return
     match = RANGE_NUMERIC.fullmatch(value)
     if match:
+        for endpoint in match.groups():
+            validate_float(endpoint, location, results)
         low, high = map(float, match.groups())
         if low > high:
             results.error(f"{location}: duration range lower bound exceeds upper bound")
@@ -206,11 +265,14 @@ def validate_duration(value: str, location: str, results: Results) -> None:
 
 def validate_rpe(value: str, location: str, results: Results) -> None:
     if value == "" or SCALAR_NUMERIC.fullmatch(value):
+        validate_float(value, location, results)
         return
     match = RANGE_NUMERIC.fullmatch(value)
     if not match:
         results.error(f"{location}: expected scalar/range numeric RPE or blank, got {value!r}")
         return
+    for endpoint in match.groups():
+        validate_float(endpoint, location, results)
     low, high = map(float, match.groups())
     if low > high:
         results.error(f"{location}: RPE range lower bound exceeds upper bound")
@@ -240,6 +302,7 @@ def validate(root: Path) -> Results:
     daily = read_csv(root, DAILY_PATH, DAILY_HEADER, results)
     training = read_csv(root, TRAINING_PATH, TRAINING_HEADER, results)
     events = read_csv(root, EVENTS_PATH, EVENTS_HEADER, results)
+    manifest = manifest_index(read_csv(root, MANIFEST_PATH, MANIFEST_HEADER, results), results)
 
     # Daily biomarkers
     daily_dates: list[date] = []
@@ -256,7 +319,8 @@ def validate(root: Path) -> Results:
             validate_float(row.get(field, ""), f"{loc}.{field}", results)
         validate_vocab(row, DAILY_VOCABS, loc, results)
         validate_tag_list(row.get("context_tags", ""), f"{loc}.context_tags", results)
-        validate_source_ref(row.get("source_ref", ""), f"{loc}.source_ref", results)
+        validate_source_ref(row.get("source_ref", ""), f"{loc}.source_ref", results,
+                            manifest=manifest, target=DAILY_PATH, row_date=row.get("date", ""))
 
     daily_min: date | None = min(daily_dates) if daily_dates else None
     daily_max: date | None = max(daily_dates) if daily_dates else None
@@ -299,7 +363,8 @@ def validate(root: Path) -> Results:
         validate_tag_list(row.get("context_tags", ""), f"{loc}.context_tags", results)
         validate_snake(row.get("protocol_status", ""), f"{loc}.protocol_status", results, allow_blank=False)
         source_ref = row.get("source_ref", "")
-        validate_source_ref(source_ref, f"{loc}.source_ref", results)
+        validate_source_ref(source_ref, f"{loc}.source_ref", results,
+                            manifest=manifest, target=TRAINING_PATH, row_date=row.get("date", ""))
     if protected_training_rows != EXPECTED_PROTECTED_TRAINING_ROWS:
         results.error(
             f"{TRAINING_PATH}: expected {EXPECTED_PROTECTED_TRAINING_ROWS} protected sessions "
@@ -348,7 +413,8 @@ def validate(root: Path) -> Results:
                     results.error(f"{loc}.related_model_error: invalid record ID {raw!r}")
                 elif raw not in known_model_ids:
                     results.error(f"{loc}.related_model_error: record {raw} not found in model-error archive")
-        validate_source_ref(row.get("source_ref", ""), f"{loc}.source_ref", results)
+        validate_source_ref(row.get("source_ref", ""), f"{loc}.source_ref", results,
+                            manifest=manifest, target=EVENTS_PATH)
     results.metrics["context_events"] = {
         "rows": len(events),
         "unique_event_ids": len({row.get("event_id", "") for row in events}),
@@ -357,6 +423,7 @@ def validate(root: Path) -> Results:
     for error in source_recoveries.validate(root):
         results.error(error)
 
+    results.metrics["private_source_manifest_versions"] = len(manifest)
     results.metrics["model_error_ids_available"] = len(known_model_ids)
     results.metrics["overall"] = "PASS" if not results.errors else "FAIL"
     return results
