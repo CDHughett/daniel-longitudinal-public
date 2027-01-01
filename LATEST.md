@@ -39,6 +39,8 @@ The weekly operating posture reflects **W52 Active**. The wider Phase 2 substate
 
 **Additional contextual observation — December 3, 2026:** The operator-reported X suspension interrupted informal public telemetry. The [W48 amendment](reports/2026-W48.md#dated-contextual-amendment-2026-12-03-resource-allocation-pivot), [historical baseline](docs/methodology/2026-12-03-digital-exposure-transition.md) and [mixed device-week follow-up](docs/methodology/2026-12-07-resource-allocation-pivot-initial-followup.md) remain intact. A [dated early checkpoint and W49 follow-up](docs/methodology/2026-12-14-resource-allocation-pivot-w49-checkpoint.md) records actual sleep observations; the [separate December 6–12 device intake](docs/methodology/2026-12-14-first-full-post-transition-device-week.md) records a 6h 03m/day headline, 43 minutes of X and higher YouTube duration than the mixed week. X totals came from two follow-up screenshots. Neither HRV changes nor longer sleep are ascribed to the pivot. See [TELEMETRY.md](TELEMETRY.md).
 
+The [December 31 review](reports/2026-12-31-resource-allocation-pivot.md) recorded 64 minutes of X use over three full weeks. Overnight sleep increased while average HRV fell. The [source record](docs/methodology/2026-12-31-resource-allocation-sources.md) distinguishes the interim observations through December 31 from public rows through December 27. W52 remains active.
+
 Definitions: [`docs/CONCEPTS.md`](docs/CONCEPTS.md). Coverage: [`data/DATA_COVERAGE.md`](data/DATA_COVERAGE.md).
 
 ---

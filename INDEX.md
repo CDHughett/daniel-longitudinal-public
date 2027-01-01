@@ -72,6 +72,8 @@ Current state source: [`LATEST.md`](./LATEST.md)
 
 **December 3, 2026 contextual observation:** [Telemetry architecture](./TELEMETRY.md) · [Historical digital-exposure evidence and private-source inventory](./docs/methodology/2026-12-03-digital-exposure-transition.md) · [W48 dated prospective amendment](./reports/2026-W48.md#dated-contextual-amendment-2026-12-03-resource-allocation-pivot) · [W48 retrospective closeout](./reports/2026-W48.md). [Initial Batch 5 follow-up](./docs/methodology/2026-12-07-resource-allocation-pivot-initial-followup.md). Bounded context events represented through December 6; completed mixed device-week evidence registered, causal outcomes unassigned and phase unchanged.
 
+**December 31 follow-up** · [Batch 6 retrospective](./reports/2026-12-31-resource-allocation-pivot.md) · [Device comparisons, calculations and source identities](./docs/methodology/2026-12-31-resource-allocation-sources.md)
+
 ---
 
 # Machine-Readable Core

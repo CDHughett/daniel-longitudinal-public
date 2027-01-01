@@ -13,6 +13,11 @@ Biological interpretation belongs in `/reports`. This file records release-level
 
 ## [Unreleased]
 
+### December 31 resource allocation review
+
+- Added the [Batch 6 retrospective](reports/2026-12-31-resource-allocation-pivot.md) and [supporting evidence](docs/methodology/2026-12-31-resource-allocation-sources.md) for the December 3 observation plan. Recorded the 21-day app, 14-day phone, 28-day daily and 27- and 28-night comparisons separately.
+- Identified the interim workbook coverage and two review copies with different file identities but matching checked fields. Preserved the original manifest, public CSV coverage through December 27, W52 active status, phase, predictions and release metadata.
+
 ### December 28 semantic validation and pre-merge artifact screen
 
 - Hardened the read-only validators: reject populated malformed/nonfinite numerics, require public source locators to resolve to the original manifest coverage and target, preserve explicitly unavailable/partial weekly metrics, and reject known private spreadsheet/workbook filenames before required PR validation passes. Added regression fixtures without altering source data.

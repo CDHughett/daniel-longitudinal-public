@@ -67,3 +67,9 @@ The [December 10 early checkpoint and W49 follow-up](docs/methodology/2026-12-14
 The Dec 13–19 phone window is separate from the Dec 14–20 W50 structured study period. This rollover adds no device evidence or recovered-time estimate; the December 31 review remains separate.
 
 The Dec 20–26 phone interval is separate from the Dec 21–27 W51 structured study period. No new device evidence, recovered-time estimate or causal effect is assigned; the December 31 review remains separate.
+
+## December 31, 2026 · Batch 6 closeout
+
+The [retrospective](reports/2026-12-31-resource-allocation-pivot.md) compares November 8–28 with December 6–26. X use fell from 84h 56m to 1h 04m, with 48 opens and zero notifications in the later period. ChatGPT use fell from 51h 36m to 17h 11m.
+
+For the two weeks per period with comparable whole-phone reports, the daily headline fell from 9h 19m to 6h 12m. The [weekly readings and calculations](docs/methodology/2026-12-31-resource-allocation-sources.md) show why the decline in app use cannot measure recovered time or changes in attention. Informal public telemetry remains inactive.
